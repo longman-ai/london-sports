@@ -22,11 +22,11 @@ export default function Header({ transparent = false }: HeaderProps) {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2.5 group">
-            <div className="w-9 h-9 rounded-lg bg-emerald-600 flex items-center justify-center group-hover:bg-emerald-700 transition-colors">
+            <div className="w-9 h-9 shrink-0 rounded-lg bg-emerald-600 flex items-center justify-center group-hover:bg-emerald-700 transition-colors">
               <span className="text-white font-bold text-sm tracking-tight">LS</span>
             </div>
-            <span className="font-semibold text-stone-900 text-[15px] hidden sm:block">
-              London Sports
+            <span className="font-semibold text-stone-900 text-[14px] sm:text-[15px]">
+              London Sports Community
             </span>
           </Link>
 
@@ -58,6 +58,7 @@ export default function Header({ transparent = false }: HeaderProps) {
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             className="md:hidden p-2 rounded-lg hover:bg-stone-100 transition-colors"
             aria-label="Toggle menu"
+            aria-expanded={mobileMenuOpen}
           >
             <svg className="w-5 h-5 text-stone-700" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               {mobileMenuOpen ? (

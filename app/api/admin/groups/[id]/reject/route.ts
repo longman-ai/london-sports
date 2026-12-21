@@ -1,3 +1,5 @@
+import { revalidateTag } from "next/cache"
+import { DIRECTORY_TAG } from "@/lib/stats"
 import { auth } from "@/auth"
 import { prisma } from "@/lib/prisma"
 import { NextRequest, NextResponse } from "next/server"
@@ -14,7 +16,7 @@ export async function POST(
   const { id } = await params
 
   try {
-    const group = await prisma.group.update({
+    await prisma.group.update({
       where: { id },
       data: {
         status: "REJECTED",
@@ -22,6 +24,7 @@ export async function POST(
         reviewedAt: new Date(),
       },
     })
+    revalidateTag(DIRECTORY_TAG, { expire: 0 })
 
     // Create audit log
     await prisma.auditLog.create({

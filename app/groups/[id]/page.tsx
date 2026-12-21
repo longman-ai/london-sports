@@ -1,3 +1,5 @@
+import { website } from "@/lib/directory"
+import JoinButton from "@/components/JoinButton"
 import { prisma } from "@/lib/prisma"
 import { notFound } from "next/navigation"
 import Header from "@/components/Header"
@@ -38,7 +40,8 @@ export async function generateMetadata({
   return {
     title,
     description,
-    openGraph: { title, description, type: "website" },
+    alternates: { canonical: `/groups/${group.id}` },
+    openGraph: { title, description, type: "website", url: `/groups/${group.id}` },
   }
 }
 
@@ -68,6 +71,7 @@ export default async function GroupDetailPage({
     orderBy: { updatedAt: "desc" },
   })
 
+  const url = website(group.contact)
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'SportsActivityLocation',
@@ -81,17 +85,14 @@ export default async function GroupDetailPage({
       addressCountry: 'GB',
     },
     ...(group.venue ? { location: { '@type': 'Place', name: group.venue } } : {}),
-    // Was using sourceUrl (internal scrape-provenance field, sometimes a
-    // Reddit thread/blog listicle) instead of contact (the club's real
-    // site) — fixed 2026-07-27 NovaList audit.
-    ...(group.contact && /^https?:\/\//i.test(group.contact) ? { url: group.contact } : {}),
+    ...(url ? { url } : {}),
   }
 
   return (
     <div className="min-h-screen bg-stone-50">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }}
       />
       <Header />
 
@@ -99,7 +100,7 @@ export default async function GroupDetailPage({
       <div className="bg-stone-900 text-white w-full flex justify-center">
         <div className="w-full max-w-5xl px-5 sm:px-8 py-8 md:py-12">
           {/* Breadcrumb */}
-          <nav className="flex items-center gap-2 text-sm text-stone-400 mb-6">
+          <nav className="flex flex-wrap items-center gap-2 text-sm text-stone-300 mb-6 [&_a]:inline-flex [&_a]:items-center">
             <Link href="/browse" className="hover:text-white transition-colors">Browse</Link>
             <span>›</span>
             <Link href={`/browse?sport=${encodeURIComponent(group.sport)}`} className="hover:text-white transition-colors">{group.sport}</Link>
@@ -109,7 +110,7 @@ export default async function GroupDetailPage({
 
           <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-4">
             <div>
-              <div className="flex items-center gap-3 mb-3">
+              <div className="flex flex-wrap items-center gap-3 mb-3">
                 <span className="text-3xl">{sportEmojis[group.sport] || '🏅'}</span>
                 <span className="px-3 py-1 text-xs font-semibold bg-emerald-600/20 text-emerald-300 border border-emerald-500/30 rounded-full">
                   {group.sport}
@@ -118,7 +119,7 @@ export default async function GroupDetailPage({
                   {group.level}
                 </span>
               </div>
-              <h1 className="text-3xl md:text-4xl font-bold mb-2">{group.name}</h1>
+              <h1 className="text-3xl md:text-4xl font-bold mb-2 wrap-anywhere">{group.name}</h1>
               <p className="text-stone-400 flex items-center gap-2">
                 <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
@@ -128,11 +129,9 @@ export default async function GroupDetailPage({
               </p>
             </div>
             <div className="flex gap-3">
-              {/* Was linking to sourceUrl instead of contact — fixed 2026-07-27
-                  NovaList audit. Guard against non-URL contact values. */}
-              {group.contact && /^https?:\/\//i.test(group.contact) && (
+              {url && (
                 <a
-                  href={group.contact}
+                  href={url}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="px-5 py-2.5 text-white bg-emerald-600 rounded-xl font-semibold hover:bg-emerald-700 transition-colors flex items-center gap-2"
@@ -170,11 +169,13 @@ export default async function GroupDetailPage({
                   </svg>
                   How to Join
                 </h2>
-                <div className="bg-white/10 backdrop-blur-sm rounded-lg p-4 border border-white/20">
-                  <p className="text-emerald-50 leading-relaxed break-all">{group.contact}</p>
-                </div>
-                <p className="text-emerald-200 text-sm mt-3">
-                  Contact the group directly using the information above to get started.
+                {url ? (
+                  <JoinButton contact={url} label={group.isVenue ? "Check availability" : "Visit organiser"} variant="secondary" />
+                ) : (
+                  <p className="leading-relaxed break-all">{group.contact}</p>
+                )}
+                <p className="text-emerald-50 text-sm mt-3">
+                  Check times, prices and entry requirements with the organiser before you travel.
                 </p>
               </div>
 

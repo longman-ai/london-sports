@@ -22,7 +22,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     title: "London Sports Community | Find Sports Groups Across London",
     description:
-      `Find and join local sports groups across all 33 London boroughs. Browse ${groupCountLabel} football, basketball, tennis, padel, running & yoga communities — free, no sign-up.`,
+      `Find and join local sports groups across all 33 London boroughs. Browse ${groupCountLabel} football, running, tennis, padel, basketball & yoga communities — free, no sign-up.`,
     keywords: [
       "london sports groups",
       "sports groups near me london",
@@ -51,9 +51,6 @@ export async function generateMetadata(): Promise<Metadata> {
       card: "summary_large_image",
       title: "London Sports Community | Find Local Sports Groups",
       description: `Browse ${groupCountLabel} sports groups across every London borough. Free directory, no sign-up required.`
-    },
-    alternates: {
-      canonical: "https://londonsportscommunity.co.uk"
     }
   };
 }

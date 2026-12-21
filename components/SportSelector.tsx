@@ -33,19 +33,20 @@ const sportSubtitles: Record<string, string> = {
 };
 
 interface SportSelectorProps {
-  // Live counts keyed by lowercase sport slug (from lib/stats.ts getSiteStats).
-  // Previously this component imported the static data/groups.ts file
-  // directly (only 48 entries covering 6 of 12 sports), so 6 sport cards
-  // always showed no count at all despite having real listings in Postgres.
-  // Fixed 2026-07-27 NovaList audit — counts are now passed down from a
-  // server component that reads live from the database.
   sportCounts: Record<string, number>;
 }
 
 export default function SportSelector({ sportCounts }: SportSelectorProps) {
+  // Lead with football and running, then show sports with more choices first.
+  const lead = ['football', 'running'];
+  const rank = (id: string) => lead.includes(id) ? lead.indexOf(id) : lead.length;
+  const ordered = [...SPORTS].sort((a, b) => {
+    return rank(a.id) - rank(b.id) || (sportCounts[b.id] ?? 0) - (sportCounts[a.id] ?? 0);
+  });
+
   return (
     <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4">
-      {SPORTS.map((sport) => {
+      {ordered.map((sport) => {
         const count = sportCounts[sport.id] || 0;
         return (
           <Link
@@ -57,12 +58,12 @@ export default function SportSelector({ sportCounts }: SportSelectorProps) {
             <div className="relative h-28 sm:h-32 w-full overflow-hidden">
               <Image
                 src={sportImages[sport.id]}
-                alt={`${sport.displayName} in London`}
+                alt=""
                 fill
                 className="object-cover group-hover:scale-105 transition-transform duration-300"
                 sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/75 to-transparent" />
               <h3 className="absolute bottom-2 left-3 text-sm sm:text-base font-semibold text-white drop-shadow-sm">
                 {sport.displayName}
               </h3>
@@ -70,11 +71,11 @@ export default function SportSelector({ sportCounts }: SportSelectorProps) {
 
             {/* Info */}
             <div className="p-3 sm:p-4">
-              <p className="text-xs text-stone-500">
+              <p className="text-xs text-stone-600">
                 {sportSubtitles[sport.id]}
               </p>
               {count > 0 && (
-                <p className="text-xs text-emerald-600 font-medium mt-1">
+                <p className="text-xs text-emerald-800 font-medium mt-1">
                   {count} {count === 1 ? 'group' : 'groups'}
                 </p>
               )}

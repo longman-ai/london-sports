@@ -5,15 +5,17 @@ import HomeSearch from '@/components/HomeSearch';
 import Link from 'next/link';
 import { SPORTS } from '@/data/sports';
 import { BOROUGHS } from '@/data/boroughs';
-import { getSiteStats, getRecentGroups } from '@/lib/stats';
+import { getSiteStats, getDirectory } from '@/lib/stats';
 import { toDbBoroughName } from '@/lib/utils';
+
+export const metadata = { alternates: { canonical: '/' } };
 
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
   name: 'London Sports Community',
   url: 'https://londonsportscommunity.co.uk',
-  description: 'Find local sports groups across London. Football, tennis, padel, running, and more across all 33 boroughs.',
+  description: 'Find local sports groups across London. Football, running, tennis, padel, and more across all 33 boroughs.',
   potentialAction: {
     '@type': 'SearchAction',
     target: 'https://londonsportscommunity.co.uk/browse?search={search_term_string}',
@@ -22,13 +24,10 @@ const jsonLd = {
 };
 
 export default async function Home() {
-  // Live counts from Postgres — previously this page read from the static
-  // 48-entry data/groups.ts file (only 6 of 12 sports), while /browse read
-  // live from the database (160 entries, all 12 sports). That split caused
-  // the homepage to show contradictory numbers vs. /browse and left several
-  // sport cards showing no count at all. Fixed 2026-07-27 NovaList audit.
   const stats = await getSiteStats();
-  const featuredGroups = await getRecentGroups(6);
+  const featuredGroups = [...await getDirectory()]
+    .sort((a, b) => b.createdAt.localeCompare(a.createdAt))
+    .slice(0, 6);
 
   const totalGroups = stats.totalGroups;
   const totalSports = SPORTS.length;
@@ -55,16 +54,16 @@ export default async function Home() {
       <main className="w-full flex flex-col items-center">
         {/* Hero */}
         <section className="relative w-full flex justify-center bg-gradient-to-b from-stone-50 to-white">
-          <div className="w-full max-w-6xl px-5 sm:px-8 pt-16 md:pt-24 pb-16">
+          <div className="w-full max-w-6xl px-5 sm:px-8 pt-7 md:pt-14 pb-7 md:pb-10">
             <div className="text-center max-w-2xl mx-auto">
-              <div className="inline-flex items-center gap-2 mb-6 px-3 py-1.5 bg-emerald-50 rounded-full border border-emerald-200">
+              <div className="inline-flex items-center gap-2 mb-4 px-3 py-1.5 bg-emerald-50 rounded-full border border-emerald-200">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
                 <span className="text-xs font-semibold text-emerald-700">
-                  {totalGroups}+ groups across {totalBoroughs} boroughs
+                  {totalGroups} groups across {totalBoroughs} boroughs
                 </span>
               </div>
 
-              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-5 leading-[1.1] text-stone-900 tracking-tight">
+              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 leading-[1.1] text-stone-900 tracking-tight">
                 Find people to
                 <br />
                 <span className="text-emerald-600">play sport with</span>
@@ -72,8 +71,8 @@ export default async function Home() {
                 in London
               </h1>
 
-              <p className="text-lg text-stone-500 max-w-lg mx-auto leading-relaxed mb-10">
-                The free directory for London&apos;s sports communities. Search by sport, borough, or group name — no sign-up needed.
+              <p className="text-base sm:text-lg text-stone-600 max-w-lg mx-auto leading-relaxed mb-5">
+                Find groups by sport, borough or name. Browse for free without an account.
               </p>
 
               {/* Search Bar */}
@@ -82,39 +81,15 @@ export default async function Home() {
           </div>
         </section>
 
-        {/* Stats Bar */}
-        <section className="w-full flex justify-center bg-white border-y border-stone-200">
-          <div className="w-full max-w-6xl px-5 sm:px-8 py-6">
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-              <div>
-                <p className="text-2xl md:text-3xl font-bold text-emerald-600">{totalGroups}+</p>
-                <p className="text-xs text-stone-500 font-medium mt-1">Active Groups</p>
-              </div>
-              <div>
-                <p className="text-2xl md:text-3xl font-bold text-emerald-600">{totalSports}</p>
-                <p className="text-xs text-stone-500 font-medium mt-1">Sports</p>
-              </div>
-              <div>
-                <p className="text-2xl md:text-3xl font-bold text-emerald-600">{totalBoroughs}</p>
-                <p className="text-xs text-stone-500 font-medium mt-1">London Boroughs</p>
-              </div>
-              <div>
-                <p className="text-2xl md:text-3xl font-bold text-emerald-600">100%</p>
-                <p className="text-xs text-stone-500 font-medium mt-1">Free to Use</p>
-              </div>
-            </div>
-          </div>
-        </section>
-
         {/* Sports Grid */}
-        <section className="py-16 md:py-20 w-full flex justify-center">
+        <section className="pt-5 pb-10 md:py-12 w-full flex justify-center">
           <div className="w-full max-w-6xl px-5 sm:px-8">
-            <div className="text-center mb-10">
+            <div className="text-center mb-5 md:mb-8">
               <h2 className="text-2xl md:text-3xl font-bold text-stone-900 mb-2">
-                What do you want to play?
+                Choose a sport
               </h2>
               <p className="text-stone-500">
-                {totalSports} sports across all {totalBoroughs} London boroughs — pick one and find a group this week
+                Explore {totalSports} sports across London
               </p>
             </div>
             <SportSelector sportCounts={stats.sportCounts} />
@@ -126,10 +101,10 @@ export default async function Home() {
           <div className="w-full max-w-6xl px-5 sm:px-8">
             <div className="text-center mb-10">
               <h2 className="text-2xl md:text-3xl font-bold text-stone-900 mb-2">
-                Popular boroughs
+                Browse by borough
               </h2>
               <p className="text-stone-500">
-                Where Londoners are finding groups right now
+                Boroughs with the most groups and venues
               </p>
             </div>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
@@ -142,7 +117,7 @@ export default async function Home() {
                   <p className="text-sm font-semibold text-stone-900 group-hover:text-emerald-700 transition-colors">
                     {borough.displayName}
                   </p>
-                  <p className="text-xs text-stone-400 mt-1">
+                  <p className="text-xs text-stone-600 mt-1">
                     {borough.count} {borough.count === 1 ? 'group' : 'groups'} · {borough.zone}
                   </p>
                 </Link>
@@ -171,11 +146,11 @@ export default async function Home() {
               {featuredGroups.map((group) => (
                 <Link
                   key={group.id}
-                  href={`/browse?sport=${encodeURIComponent(group.sport)}`}
+                  href={`/groups/${group.id}`}
                   className="bg-white rounded-xl border border-stone-200 p-5 hover:border-emerald-300 hover:shadow-md card-hover transition-all"
                 >
                   <div className="flex items-start justify-between gap-2 mb-2">
-                    <p className="text-sm font-semibold text-stone-900 line-clamp-1">{group.name}</p>
+                    <p className="min-w-0 text-sm font-semibold text-stone-900 line-clamp-2">{group.name}</p>
                     {group.isVenue && (
                       <span className="flex-shrink-0 text-xs font-medium px-2 py-0.5 rounded-full bg-stone-100 text-stone-600 border border-stone-200">
                         Venue
@@ -192,7 +167,7 @@ export default async function Home() {
             </div>
             <div className="text-center mt-8">
               <Link href="/browse" className="text-sm font-semibold text-emerald-600 hover:text-emerald-700 transition-colors">
-                View all {totalGroups}+ groups →
+                View all {totalGroups} groups →
               </Link>
             </div>
           </div>
@@ -210,7 +185,7 @@ export default async function Home() {
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {[
-                { step: '01', title: 'Search or browse', desc: 'Type a sport, pick a borough, or just browse — we\'ll show you what\'s near you.', icon: '🔍' },
+                { step: '01', title: 'Search or browse', desc: 'Type a sport, pick a borough or look up a group by name.', icon: '🔍' },
                 { step: '02', title: 'Find your group', desc: 'Every listing has location, skill level, and direct contact info.', icon: '📍' },
                 { step: '03', title: 'Get playing', desc: 'Contact the group directly and start playing this week. No middleman.', icon: '🤝' },
               ].map((item) => (
