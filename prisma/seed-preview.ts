@@ -21,7 +21,7 @@ async function seed() {
     const data = {
       ...group, venue: 'Synthetic test venue', area: group.borough,
       level: 'All levels', description: 'Synthetic listing for preview testing only.',
-      contact: '', sourceUrl: 'https://example.com/', status: pending ? 'PENDING' as const : 'APPROVED' as const,
+      contact: 'https://example.com/', sourceUrl: 'https://example.com/', status: pending ? 'PENDING' as const : 'APPROVED' as const,
       sourceType: 'MANUAL_ENTRY' as const, externalId: id,
     };
     await prisma.group.upsert({ where: {id}, update: data, create: {id, ...data} });

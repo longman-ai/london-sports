@@ -15,11 +15,9 @@ import Footer from '@/components/Footer';
 
 type PageProps = { params: Promise<{ 'sport-borough': string }> };
 
-// Render valid combinations on demand, including newly populated boroughs.
-export const revalidate = 300;
-export async function generateStaticParams() {
-  return [];
-}
+// Render valid combinations on request: an empty static-parameter list
+// returned 404 on the hosted Vercel preview. The directory has its own cache.
+export const dynamic = "force-dynamic";
 
 const getLocalPage = cache(async (slug: string) => {
   const parsed = parseSlug(slug);
