@@ -1,7 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Do not transmit paths or query strings through referrer headers.
+  async headers(){return [{source:"/:path*",headers:[{key:"Referrer-Policy",value:"strict-origin"}]}]}
 };
 
 export default nextConfig;

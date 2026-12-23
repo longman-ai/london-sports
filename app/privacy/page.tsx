@@ -1,4 +1,5 @@
 import Header from '@/components/Header'
+import AnalyticsPreferences from '@/components/AnalyticsPreferences'
 import Footer from '@/components/Footer'
 import Link from 'next/link'
 import type { Metadata } from 'next'
@@ -15,7 +16,7 @@ export default function PrivacyPage() {
       <main className="flex-1 w-full flex flex-col items-center">
         <div className="w-full max-w-3xl px-5 sm:px-8 py-16 md:py-20">
           <h1 className="text-3xl md:text-4xl font-bold text-stone-900 mb-2">Privacy Policy</h1>
-          <p className="text-stone-500 mb-10">Last updated: 27 July 2026</p>
+          <p className="text-stone-500 mb-10">Last updated: 23 December 2026</p>
 
           <div className="prose prose-stone max-w-none space-y-8">
             <section>
@@ -43,8 +44,8 @@ export default function PrivacyPage() {
                   information, when you <Link href="/submit" className="text-emerald-600 hover:underline">submit a group listing</Link>.
                 </li>
                 <li>
-                  <strong>Basic technical data:</strong> IP address, used only transiently for spam/rate
-                  limiting on forms — not stored long-term or used for tracking.
+                  <strong>Basic technical data:</strong> IP address used transiently for spam/rate
+                  limiting on forms. Optional analytics are described below.
                 </li>
               </ul>
             </section>
@@ -57,6 +58,14 @@ export default function PrivacyPage() {
                 review and publish group listings. We do not sell your data, and we do not use it for
                 advertising or third-party marketing.
               </p>
+            </section>
+
+            <section id="analytics">
+              <h2 className="text-lg font-bold text-stone-900 mb-2">Optional website analytics</h2>
+              <p className="text-stone-600 leading-relaxed mb-3">With your permission, we use Vercel Web Analytics to understand visits to public directory pages, listed groups viewed, clicks to organisers and successful group and newsletter form submissions. These actions help us improve the directory; clicks do not tell us whether you actually booked or attended a session.</p>
+              <p className="text-stone-600 leading-relaxed mb-3">Vercel uses a short-lived daily visitor hash rather than third-party advertising cookies. We strip URL query strings and record only approved campaign labels, public listing IDs, sports, boroughs and action types. We do not send names, emails, contact details, entered search text or organiser contact URLs as conversion properties. We store your analytics choice on the device for up to 180 days; if allowed, a limited campaign label is kept for the tab session. Declining does not affect browsing or forms, and changing to decline clears that attribution and stops further analytics events.</p>
+              <p className="text-stone-600 leading-relaxed mb-3">Analytics records are processed by Vercel for site measurement and are not used for advertising. See <a className="text-emerald-800 underline" href="https://vercel.com/docs/analytics/privacy-policy" target="_blank" rel="noreferrer">Vercel Web Analytics privacy information</a>.</p>
+              <AnalyticsPreferences className="min-h-11 px-3 py-2 border border-emerald-700 rounded-lg text-emerald-800 text-sm font-semibold" />
             </section>
 
             <section>

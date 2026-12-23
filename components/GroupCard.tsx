@@ -34,7 +34,7 @@ export default function GroupCard({ group }: { group: Listing }) {
           className="flex-1 inline-flex items-center justify-center min-h-11 px-3 py-2 rounded-lg bg-emerald-700 hover:bg-emerald-800 text-white font-semibold text-sm whitespace-nowrap">
           View details
         </Link>
-        {url && <JoinButton contact={url} label={group.isVenue ? 'Check availability' : 'Organiser'} name={group.name} />}
+        {url && <JoinButton contact={url} label={group.isVenue ? 'Check availability' : 'Organiser'} name={group.name} listing={{groupId:group.id,sport:group.sport,borough:group.borough}} placement="card" />}
       </div>
     </article>
   );

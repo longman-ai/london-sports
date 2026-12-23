@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 import { getSiteStats } from "@/lib/stats";
+import ConversionAnalytics from "@/components/ConversionAnalytics";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -72,7 +73,9 @@ export default function RootLayout({
         {process.env.VERCEL_ENV === 'preview' && (
           <div className="bg-amber-100 text-amber-950 px-4 py-2 text-center text-xs font-semibold" role="note">Design preview · isolated sample listings, not the live directory.</div>
         )}
-        {children}
+        <ConversionAnalytics preview={process.env.VERCEL_ENV === 'preview'} production={process.env.VERCEL_ENV === 'production'}>
+          {children}
+        </ConversionAnalytics>
       </body>
     </html>
   );
