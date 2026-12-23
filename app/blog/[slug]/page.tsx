@@ -19,6 +19,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!post) return {};
 
   return {
+    alternates: { canonical: `/blog/${post.slug}` },
     title: post.metaTitle,
     description: post.metaDescription,
     openGraph: {

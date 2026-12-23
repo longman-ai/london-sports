@@ -5,6 +5,7 @@ import { BLOG_POSTS } from '@/data/blog';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog' },
   title: 'Blog | London Sports Community',
   description: 'Guides, tips, and articles about finding and joining sports groups across London. Padel courts, running clubs, and more.',
   openGraph: {

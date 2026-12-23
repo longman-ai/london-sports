@@ -9,11 +9,11 @@ export default function BrowseLoading() {
           {/* Title skeleton */}
           <div className="mb-8">
             <div className="h-9 w-48 bg-stone-200 rounded-lg animate-pulse mb-3" />
-            <div className="h-5 w-72 bg-stone-200 rounded-lg animate-pulse" />
+            <div className="h-5 w-full max-w-72 bg-stone-200 rounded-lg animate-pulse" />
           </div>
 
           {/* Filter bar skeleton */}
-          <div className="flex gap-3 mb-8">
+          <div className="flex flex-wrap gap-3 mb-8">
             <div className="h-10 w-32 bg-stone-200 rounded-lg animate-pulse" />
             <div className="h-10 w-32 bg-stone-200 rounded-lg animate-pulse" />
             <div className="h-10 w-48 bg-stone-200 rounded-lg animate-pulse" />

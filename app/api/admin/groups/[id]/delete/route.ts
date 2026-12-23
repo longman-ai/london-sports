@@ -1,3 +1,5 @@
+import { revalidateTag } from "next/cache"
+import { DIRECTORY_TAG } from "@/lib/stats"
 import { auth } from "@/auth"
 import { prisma } from "@/lib/prisma"
 import { NextRequest, NextResponse } from "next/server"
@@ -17,6 +19,7 @@ export async function POST(
     const group = await prisma.group.delete({
       where: { id },
     })
+    revalidateTag(DIRECTORY_TAG, { expire: 0 })
 
     await prisma.auditLog.create({
       data: {
