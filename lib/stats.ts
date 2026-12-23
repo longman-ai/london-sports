@@ -13,15 +13,16 @@ export const getDirectory = cache(unstable_cache(async () => {
     select: {
       id: true, name: true, sport: true, borough: true, venue: true,
       area: true, level: true, description: true, isVenue: true, contact: true,
-      createdAt: true, updatedAt: true,
+      createdAt: true, updatedAt: true, lastVerified: true,
     },
   });
   return directoryRows(rows).map(row => ({
     ...row,
     createdAt: row.createdAt.toISOString(),
     updatedAt: row.updatedAt.toISOString(),
+    lastVerified: row.lastVerified?.toISOString() ?? null,
   }));
-}, ['public-directory-v1'], { revalidate: 300, tags: [DIRECTORY_TAG] }));
+}, ['public-directory-v2'], { revalidate: 300, tags: [DIRECTORY_TAG] }));
 
 export type Listing = Awaited<ReturnType<typeof getDirectory>>[number];
 

@@ -1,5 +1,7 @@
 import { website } from "@/lib/directory"
 import JoinButton from "@/components/JoinButton"
+import ListingPracticalDetails from "@/components/ListingPracticalDetails"
+import { listingFacts } from "@/lib/listing-facts"
 import { prisma } from "@/lib/prisma"
 import { notFound } from "next/navigation"
 import Header from "@/components/Header"
@@ -72,6 +74,7 @@ export default async function GroupDetailPage({
   })
 
   const url = website(group.contact)
+  const facts = listingFacts(group)
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'SportsActivityLocation',
@@ -159,6 +162,12 @@ export default async function GroupDetailPage({
                 <p className="text-stone-600 whitespace-pre-wrap leading-relaxed">
                   {group.description}
                 </p>
+              </div>
+
+              <div className="bg-white rounded-xl border border-stone-200 p-6 md:p-8">
+                <p className="text-xs font-semibold uppercase tracking-wider text-emerald-800 mb-2">{facts.format || (group.isVenue ? 'Venue' : 'Group')}</p>
+                <h2 className="text-lg font-bold text-stone-900 mb-4">Plan your visit</h2>
+                <ListingPracticalDetails facts={facts} />
               </div>
 
               {/* How to Join */}
