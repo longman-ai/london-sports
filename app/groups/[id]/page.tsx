@@ -1,5 +1,6 @@
 import { website } from "@/lib/directory"
 import JoinButton from "@/components/JoinButton"
+import ListingViewEvent from "@/components/ListingViewEvent"
 import ListingPracticalDetails from "@/components/ListingPracticalDetails"
 import { listingFacts } from "@/lib/listing-facts"
 import { prisma } from "@/lib/prisma"
@@ -75,6 +76,7 @@ export default async function GroupDetailPage({
 
   const url = website(group.contact)
   const facts = listingFacts(group)
+  const listing = {groupId:group.id,sport:group.sport,borough:group.borough}
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'SportsActivityLocation',
@@ -98,6 +100,7 @@ export default async function GroupDetailPage({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }}
       />
       <Header />
+      <ListingViewEvent {...listing} />
 
       {/* Hero Section */}
       <div className="bg-stone-900 text-white w-full flex justify-center">
@@ -133,17 +136,7 @@ export default async function GroupDetailPage({
             </div>
             <div className="flex gap-3">
               {url && (
-                <a
-                  href={url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="px-5 py-2.5 text-white bg-emerald-600 rounded-xl font-semibold hover:bg-emerald-700 transition-colors flex items-center gap-2"
-                >
-                  Visit Website
-                  <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                  </svg>
-                </a>
+                <JoinButton contact={url} label="Visit Website" name={group.name} variant="hero" listing={listing} placement="detail_hero" />
               )}
             </div>
           </div>
@@ -179,7 +172,7 @@ export default async function GroupDetailPage({
                   How to Join
                 </h2>
                 {url ? (
-                  <JoinButton contact={url} label={group.isVenue ? "Check availability" : "Visit organiser"} variant="secondary" />
+                  <JoinButton contact={url} label={group.isVenue ? "Check availability" : "Visit organiser"} variant="secondary" name={group.name} listing={listing} placement="detail_join" />
                 ) : (
                   <p className="leading-relaxed break-all">{group.contact}</p>
                 )}

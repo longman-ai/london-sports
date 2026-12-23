@@ -24,7 +24,7 @@ export async function POST(req: NextRequest) {
     }
 
     // Create the group with PENDING status
-    const group = await prisma.group.create({
+    await prisma.group.create({
       data: {
         name,
         sport,
@@ -41,8 +41,10 @@ export async function POST(req: NextRequest) {
       },
     })
 
-    // Redirect to success page
-    return NextResponse.redirect(new URL("/submit/success", req.url))
+    // A successful JSON receipt is used by the client to record one conversion.
+    // Native form submission still works without JavaScript; 303 changes POST to GET.
+    if (req.headers.get("accept")?.includes("application/json")) return NextResponse.json({ok:true}, {status:201})
+    return NextResponse.redirect(new URL("/submit/success", req.url),303)
   } catch (error) {
     console.error("Error submitting group:", error)
     return NextResponse.json(

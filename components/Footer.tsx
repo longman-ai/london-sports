@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import NewsletterForm from './NewsletterForm';
+import AnalyticsPreferences from './AnalyticsPreferences';
 
 export default function Footer() {
   return (
@@ -64,6 +65,7 @@ export default function Footer() {
               <li><Link href="/about" className="text-stone-400 hover:text-white text-sm transition-colors">About</Link></li>
               <li><Link href="/contact" className="text-stone-400 hover:text-white text-sm transition-colors">Contact</Link></li>
               <li><Link href="/privacy" className="text-stone-400 hover:text-white text-sm transition-colors">Privacy Policy</Link></li>
+              <li><AnalyticsPreferences className="text-stone-400 hover:text-white text-sm transition-colors text-left underline" /></li>
             </ul>
           </div>
         </div>

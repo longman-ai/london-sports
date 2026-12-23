@@ -1,6 +1,7 @@
 'use client'
 
-import { useState } from 'react'
+import { useRef, useState } from 'react'
+import { useConversionTracking } from './ConversionAnalytics'
 
 // Was a permanently-disabled "coming soon" input/button. Fixed 2026-07-27
 // NovaList audit: this is the site's most valuable commercial asset (an
@@ -10,12 +11,16 @@ import { useState } from 'react'
 // no new external provider dependency required to start collecting emails
 // today.
 export default function NewsletterForm() {
+  const {record}=useConversionTracking()
+  const busy=useRef(false)
   const [email, setEmail] = useState('')
   const [status, setStatus] = useState<'idle' | 'loading' | 'done' | 'error'>('idle')
   const [error, setError] = useState('')
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault()
+    if (busy.current) return
+    busy.current=true
     setStatus('loading')
     setError('')
     try {
@@ -25,17 +30,18 @@ export default function NewsletterForm() {
         body: JSON.stringify({ email }),
       })
       const data = await res.json()
-      if (!res.ok) {
+      if (!res.ok || data.ok !== true) {
         setError(data.error || 'Something went wrong')
         setStatus('error')
         return
       }
+      record('newsletter_signup_success')
       setStatus('done')
       setEmail('')
     } catch {
       setError('Failed to connect. Please try again.')
       setStatus('error')
-    }
+    } finally { busy.current=false }
   }
 
   if (status === 'done') {

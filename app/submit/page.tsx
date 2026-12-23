@@ -1,4 +1,5 @@
 import Header from "@/components/Header"
+import TrackedSubmitForm from "@/components/TrackedSubmitForm"
 import Footer from "@/components/Footer"
 import Link from "next/link"
 import { Metadata } from "next"
@@ -31,9 +32,7 @@ export default function SubmitGroupPage() {
       {/* Form */}
       <div className="w-full flex justify-center">
         <div className="w-full max-w-2xl px-5 sm:px-8 py-8 md:py-10">
-          <form
-            action="/api/submit-group"
-            method="POST"
+          <TrackedSubmitForm
             className="bg-white rounded-xl border border-stone-200 p-6 md:p-8 shadow-sm"
           >
             {/* Group Name */}
@@ -180,7 +179,7 @@ export default function SubmitGroupPage() {
                 Submissions are reviewed before going live. This usually takes less than 24 hours.
               </p>
             </div>
-          </form>
+          </TrackedSubmitForm>
         </div>
       </div>
 
