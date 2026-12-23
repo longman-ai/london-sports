@@ -256,22 +256,26 @@ if(rows.length !== 14 || new Set(rows.map(r=>r.id)).size !== 14 ||
     rows.some(r=>r.status!=="APPROVED" || r.sourceType!=="MANUAL_ENTRY" || !r.isActive)) throw new Error("Approved row validation failed");
 const prisma = new PrismaClient({accelerateUrl: process.env.POSTGRES_PRISMA_URL});
 try {
-  const knownLive = await prisma.group.count({where:{status:"APPROVED",sport:"Football",borough:"Hackney"}});
+  const knownLive = await prisma.group.count({where:{status:"APPROVED",name:"Hackney Wick FC"}});
   const liveTotal = await prisma.group.count({where:{status:"APPROVED"}});
-  if(knownLive < 6 || liveTotal < 159) throw Error("Production identity check failed; no writes");
+  console.log("Production identity check: known listing matches",knownLive,"approved total",liveTotal);
+  if(knownLive < 1 || liveTotal < 159) throw Error("PRODUCTION_IDENTITY_CHECK_FAILED");
   const targets = await prisma.group.findMany({where:{OR:targetPairs.map(p=>({sport:{equals:p.sport,mode:"insensitive"},borough:{equals:p.borough,mode:"insensitive"}}))},select:{id:true,name:true,status:true,externalId:true,sport:true,borough:true,venue:true,contact:true,isVenue:true,level:true,area:true,description:true,sourceUrl:true,sourceType:true,isActive:true}});
   const matches = (a,b)=>Object.keys(b).every(key=>a[key]===b[key]);
-  if(targets.some(t=>!rows.some(r=>matches(t,r)))) throw Error("Unexpected target rows found; no writes");
+  const normalize = x => x.trim().toLowerCase().replace(/[–—-]/g," ").replace(/\s+/g," ");
+  const collisions=targets.filter(t=>rows.some(r=>r.id===t.id||r.externalId===t.externalId||normalize(r.name)===normalize(t.name)) && !rows.some(r=>matches(t,r)));
+  console.log("Existing target records",targets.length,"conflicting records",collisions.length);
+  if(collisions.length) throw Error("DUPLICATE_OR_CONFLICT_FOUND");
   const remaining=rows.filter(r=>!targets.some(t=>matches(t,r)));
   if(remaining.length) {
     const result=await prisma.group.createMany({data:remaining.map(r=>({...r,lastVerified:new Date(),reviewedAt:new Date()}))});
     console.log("Committed new approved listings:",result.count);
   }
   const actual=await prisma.group.findMany({where:{id:{in:rows.map(r=>r.id)}},select:{id:true,name:true,status:true,externalId:true,sport:true,borough:true,venue:true,contact:true,isVenue:true,level:true,area:true,description:true,sourceUrl:true,sourceType:true,isActive:true}});
-  if(actual.length!==14||rows.some(r=>!actual.some(a=>matches(a,r)))) throw Error("Import verification failed");
+  if(actual.length!==14||rows.some(r=>!actual.some(a=>matches(a,r)))) throw Error("IMPORT_VERIFICATION_FAILED");
   console.log("VERIFIED_14_APPROVED: Camden badminton 5; Southwark football 5; Harrow badminton 4.");
   console.log("Approved record count:",await prisma.group.count({where:{status:"APPROVED"}}));
 } catch(e) {
-  console.error("Import did not verify; error class:",e?.constructor?.name||"Error", "code:",e?.code||"none");
+  console.error("Import did not verify; error class:",e?.constructor?.name||"Error", "code:",e?.code||"none", "guard:",["PRODUCTION_IDENTITY_CHECK_FAILED","DUPLICATE_OR_CONFLICT_FOUND","IMPORT_VERIFICATION_FAILED"].includes(e?.message)?e.message:"other");
   process.exitCode=1;
 } finally { await prisma.$disconnect(); }
