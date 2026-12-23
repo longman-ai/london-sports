@@ -1,201 +1,39 @@
-# London Sports Community - Reel Production Workflow
+# Reel production workflow v2
 
-> Using Final Cut Pro (Mac/iPad) + Apple Creator Studio Pro
-> Goal: Batch-produce 2 weeks of reels in one session (~8-10 reels)
+**Goal:** one person can produce three useful short videos, one derived carousel and two Story clusters per week. Test quality before increasing frequency; prepare in weekly batches because fixtures and prices change. Final Cut Pro on Mac/iPad if already installed, or simple native editor; Motion and Pixelmator optional, not a prerequisite.
 
----
+## Setup (one time)
+- Create FCP Library “LSC Reels”, Events by month; project 1080x1920, 9:16, 30 fps, H.264 MP4. Reusable caption, lower third (borough, sport), end card with logo/domain. Keep words away from platform UI, check on phone.
+- Reuse existing emerald/stone colours and LS icon. First frame is the hook/actual utility, not a two-second branded intro. Use a lightly branded text treatment with readable captions. Max 2 key facts per frame.
+- Preserve a clean export (no platform watermark/music) for cross-posting. Native calls to action and caption per channel. Music optional: original voice/ambient audio or appropriately licensed track; TikTok recommends the commercial music library for brand promotion ([official guidance](https://support.tiktok.com/en/search?searchTerm=commercial%20use%20of%20music)); don't assume YouTube or other stock music is licensed across platforms. Keep license proof. 
+- Store source and rights ledger privately: post ID, group ID, source URL, date, fee/schedule/eligibility verified, rights holder, permission scope, edit file, destination URL, publishing status and owner approval. No credentials, contact personal data or private analytics in public repo. Original exterior/gear footage works if permission/privacy rules satisfied; no fake group footage or testimonials. If using illustrative imagery, label clearly and never suggest it depicts a specific club. Use original borough label/graphic rather than copied map footage unless usage rights and attribution are checked.
 
-## Setup (One-Time, ~30 min)
+## Weekly batch (estimated 3–4 hours; measure actual)
+| Step | Timebox | Result |
+|---|---:|---|
+| Select 3 topics and verify organizer sources + approved footage | 35 min | 3 facts sheets + exact URLs |
+| Record current site on phone + own shots/voice or text | 40 min | Clean assets and readable screen demo |
+| Edit 3 videos (15–30s) in FCP | 70 min | 3 clean 9:16 masters, captions, one CTA |
+| Turn the best post into 4–6 carousel slides, create 2 Story clusters | 30 min | 1 4:5 carousel + 2 Stories |
+| Check, export, preview captions/destination links and draft in native scheduler | 25 min | 3–4 approved draft assets, platform-specific CTA |
+| Weekly numbers/learning | 15 min | Keep/adjust/stop decision |
+Total estimate ~3h35m plus 10–15 min on four days for genuine replies. If time constrained, publish 2 useful videos and 1 carousel rather than seven low-value posts.
 
-### 1. Create Your FCP Library
-- Open Final Cut Pro
-- Create a new Library: `LDN Sports Reels`
-- Create Events by month: `March 2026`, `April 2026`, etc.
-- Set default project settings: **1080x1920 (9:16 vertical)**, 30fps
+## Pre-post gate (repeat on publication day)
+1. Live site, not a preview: relevant page loads on a phone; count and names match, no test data. One exact destination; current profile/Story target and UTM checked. 
+2. Verify actual organiser page for event date, capacity, age/skill, price + membership fees, venue address, nearest verified station, first-time/solo eligibility. “Usual schedule” and “checked [date]” are honest; availability is never guaranteed. For empty/unconfirmed/no-event options omit or offer accurate alternative.
+3. No sweeping claims (“every sports group”, “all active”, “free to join”, “turn up now” without proof); distinguish directory (free browsing) from organiser fee.
+4. Visuals original/licensed/permission-safe, no identifying minors, permission for participating people and organiser assets, accurate captions, approved Collab invite if applicable; native commercial music rules/disclosure followed. 
+5. Preview with sound off, no cropped text, avoid rapid unreadable graphics; read captions aloud. No dead links, non-clickable CTA misdirection or TikTok link promise if unverified. 
+6. Explicit approved content/time/account before scheduling or posting; no surprise campaigns. Don't ask a club for a generic shout-out or send repeated DMs to public handles.
+7. After posting, record URL, actual time, creative ID, any event changes; fix stale claims promptly and link correction. Weekly compare same-age metrics (24h/7d) across comparable posts.
 
-### 2. Build Your Template Project
-Create one master project with these layers (top to bottom):
-- **Text overlay layer** (for captions/hooks)
-- **Main video/photo layer**
-- **Background layer** (emerald gradient or solid #059669)
-- **Music layer**
+## Editing details
+- 0–2 sec: local question: “£6 badminton in Camden?”; 2–12 sec: 1–3 proof points/offline footage or real card; 12–20 sec: tell the action and exact destination. Add an optional 3-second end card, not mandatory.
+- Record voice quietly; text-led or normal accent is fine; founder face optional. Captions checked for spelling, venue names and price units. Don't over-edit: observer should know where/how to join without sound.
+- For carousels use 1080x1350, title on first slide, one location/step per subsequent slide, final slide single destination; never rank sessions “best” without criteria.
+- Schedule within verified programme horizon; check native scheduling availability/limits in account, not old fixed limits. Keep dates anchored to Europe/London; test times rather than promising the best time.
+- IG primary, TikTok native clean reuse if eligible. Recut openings per platform and test one variable at a time. Avoid an account of endless website screenshots; build episodes with first-person context, real local views and permission-based organiser clips.
 
-Save this as a template - duplicate it for each new reel.
-
-### 3. Create Motion Templates (Optional but Pro)
-Using **Motion** (included in Creator Studio):
-- **Branded intro:** 2-sec emerald swoosh with "London Sports Community" logo
-- **Lower third:** Name/sport/borough bar in emerald
-- **End card:** "Find your group - link in bio" with logo
-- Export as FCP templates so they're always in your effects browser
-
-### 4. Stock Assets Folder
-Create a folder structure on your Mac:
-```
-LDN-Sports-Reels/
-├── templates/          # Motion templates
-├── music/              # Royalty-free tracks (see below)
-├── footage/            # B-roll clips
-│   ├── football/
-│   ├── running/
-│   ├── padel/
-│   └── general-london/
-├── screenshots/        # Website screenshots for walkthroughs
-└── exports/            # Final exported reels
-```
-
----
-
-## Music Sources (Free/Licensed)
-
-- **Apple Creator Studio** includes royalty-free loops in Logic Pro - export and use
-- **Epidemic Sound** - 30-day free trial, huge library (cancel before charge)
-- **YouTube Audio Library** - free, safe for all platforms
-- **Uppbeat** - free tier with attribution
-- Pick 3-5 upbeat tracks and reuse them for brand consistency
-
----
-
-## The 5 Reel Formats
-
-### Format 1: "POV: Your Mate Asks..." (Shareability Play)
-- **Length:** 15-20 sec
-- **Hook:** Text on screen "POV: your mate asks where to play football in [Borough]"
-- **Body:** Quick scroll through groups on the website (screen recording)
-- **CTA:** "Link in bio - it's free"
-- **Why it works:** DM shares are #1 algorithm signal in 2026. People literally send these to mates
-
-### Format 2: Borough Spotlight
-- **Length:** 20-30 sec
-- **Hook:** "I found every sports group in [Borough]"
-- **Body:** Map zoom into borough + scroll through available groups
-- **CTA:** "Which borough should I do next? Comment below"
-- **Why it works:** Local content gets saved and shared. Comments boost reach
-
-### Format 3: Sport Guide
-- **Length:** 15-25 sec
-- **Hook:** "Best [sport] groups in London"
-- **Body:** Quick cuts of 3-5 groups with name/location overlay
-- **CTA:** "All free to browse - link in bio"
-- **Why it works:** Targets people searching for specific sports
-
-### Format 4: How-To Walkthrough
-- **Length:** 20-30 sec
-- **Hook:** "Finding a sports group in London takes 10 seconds"
-- **Body:** Screen recording of browsing the site, filtering by sport/borough
-- **CTA:** "Try it yourself - link in bio"
-- **Why it works:** Product demo disguised as helpful content
-
-### Format 5: Group Owner Spotlight
-- **Length:** 25-30 sec
-- **Hook:** "[Group name] runs [sport] every [day] in [area]"
-- **Body:** Quick info about the group, what to expect, how to join
-- **CTA:** "Found on London Sports Community - free directory, link in bio"
-- **Why it works:** Group owners share it with their members = instant reach
-
----
-
-## Batch Production Workflow
-
-### Phase 1: Script & Plan (~30 min)
-1. Pick 8-10 reels from the formats above
-2. Write the hook text for each (this is the most important part)
-3. Note which boroughs/sports/groups each reel covers
-4. Assign a music track to each
-
-### Phase 2: Capture (~45 min)
-1. **Screen recordings:** Open the website on your phone, record yourself browsing relevant pages. Do all screen recordings in one go
-2. **Map clips:** Screen record Google Maps zooming into each borough
-3. **B-roll (optional):** Film any local sports footage if you're near a park/court
-4. **Voiceover:** Record all voiceovers in one session using Voice Memos. Keep it casual, like talking to a mate. Script the first line (hook), wing the rest
-
-### Phase 3: Edit in FCP (~2-3 hours for 8-10 reels)
-For each reel:
-1. Duplicate your template project
-2. Drop in screen recording / footage
-3. Add voiceover
-4. Add text overlay (hook text - big, readable, centred)
-5. Add branded intro (2 sec) and end card (3 sec)
-6. Add lower third for any group/borough names
-7. Add music (duck under voiceover)
-8. Trim to 15-30 seconds
-9. Export: H.264, 1080x1920, Best Quality
-
-**FCP Speed Tips:**
-- Use Blade tool (B) to quick-cut between clips
-- Use the Range tool to select and delete dead space
-- Copy/paste colour corrections across all reels
-- Use Compound Clips to group your text + background layers
-- Use Roles to organise voiceover vs music vs SFX
-
-### Phase 4: Export & Schedule (~20 min)
-1. Export all reels to your `exports/` folder
-2. AirDrop to your phone (or use iCloud)
-3. Upload to IG and TikTok
-   - **IG:** Schedule via Meta Business Suite (up to 75 days out)
-   - **TikTok:** Schedule via TikTok Studio (up to 10 days out)
-4. Add captions, hashtags, and sounds in-app
-
----
-
-## Posting Schedule
-
-| Day | Time | Format | Notes |
-|-----|------|--------|-------|
-| Mon | 12:30 | Borough Spotlight | Start of week energy |
-| Wed | 17:30 | POV / How-To | After-work scrolling peak |
-| Fri | 12:30 | Sport Guide | Weekend planning mode |
-| Sun | 10:00 | Group Spotlight | Sunday morning browsing |
-
-4 reels/week = 16-17 reels/month. One batch session every 2 weeks.
-
----
-
-## Hashtag Strategy
-
-### Core (use on every post)
-`#LondonSports #SportsinLondon #LondonFitness #LDNSports`
-
-### Borough-specific (rotate)
-`#Hackney #Southwark #Camden #Islington #Greenwich` etc.
-
-### Sport-specific (rotate)
-`#LondonFootball #LondonRunning #LondonPadel #LondonTennis #LondonBasketball`
-
-### Growth (rotate 3-5 per post)
-`#NewToLondon #LondonLife #ThingsToDoInLondon #ActiveLondon #LondonCommunity`
-
----
-
-## Voiceover Tips
-
-- **Be casual.** Talk like you're telling a mate about it, not presenting
-- **Start with energy.** The first 2 seconds decide if someone keeps watching
-- **Keep it short.** 15 words per clip max. Let the visuals do the work
-- **Record in a quiet room.** Bathroom acoustics actually work well
-- **Use your normal accent.** Authenticity > polish
-
----
-
-## Using Pixelmator Pro (Thumbnails & Carousels)
-
-For static posts and carousel slides:
-1. Create a 1080x1350 template (4:5 ratio for IG feed)
-2. Emerald background (#059669) with white text
-3. Use for: "Top 5 [sport] groups in [borough]" carousel posts
-4. These supplement reels for the algorithm (mix of content types)
-
----
-
-## Week 1 Production Checklist
-
-- [ ] Set up FCP Library + template project
-- [ ] Create branded intro/end card in Motion (or just use text)
-- [ ] Record screen captures for 4 reels
-- [ ] Record voiceovers for 4 reels
-- [ ] Edit and export 4 reels
-- [ ] Schedule first week: Mon/Wed/Fri/Sun
-- [ ] Write captions and add hashtags
-
-**Time estimate for first batch:** ~4 hours (including setup)
-**Time estimate for subsequent batches:** ~2-3 hours for 8 reels
+## Review cadence
+At 24h and 7d record native reach, views (platform-specific), average watch time when provided, shares, saves, profile visits, link taps. Do not equate views or impressions with people. Compare to actual tracked visits, outbound organiser-click events and verified successes; mark N/A where unmeasured. Use same-age posts, not inflated follower goals. See launch-pack.md and measurement-template.csv.
