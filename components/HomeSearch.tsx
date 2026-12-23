@@ -1,47 +1,50 @@
 import Link from 'next/link';
 import { sportLocations } from '@/lib/directory';
 import { getDirectory } from '@/lib/stats';
+import { listingCounts } from '@/lib/listing-counts';
+import { SPORTS } from '@/data/sports';
+import { BOROUGHS } from '@/data/boroughs';
+import { toDbBoroughName } from '@/lib/utils';
+import HomeSearchFilters from './HomeSearchFilters';
 
 const examples = [
-  { sport: 'Football', borough: 'Hackney', icon: '⚽' },
-  { sport: 'Running', borough: 'Islington', icon: '🏃' },
-  { sport: 'Tennis', borough: 'Camden', icon: '🎾' },
-  { sport: 'Padel', borough: 'Westminster', icon: '🎾' },
+  { sport: 'Football', borough: 'Hackney' },
+  { sport: 'Running', borough: 'Islington' },
+  { sport: 'Tennis', borough: 'Camden' },
+  { sport: 'Padel', borough: 'Westminster' },
 ];
 
 export default async function HomeSearch() {
   const directory = await getDirectory();
+  const sports = SPORTS.map(s => ({ label: s.displayName, value: s.displayName }));
+  const boroughs = BOROUGHS.map(b => ({ label: b.displayName, value: toDbBoroughName(b.displayName) }))
+    .sort((a,b) => a.label.localeCompare(b.label, 'en-GB'));
   return (
-    <div className="w-full mx-auto">
-      <form action="/browse" role="search" className="mb-4 mx-auto max-w-xl">
-        <div className="flex items-center gap-2 bg-white rounded-xl shadow-lg shadow-stone-900/5 border border-stone-200 p-1.5 focus-within:ring-2 focus-within:ring-emerald-600">
-          <svg aria-hidden="true" className="hidden sm:block ml-3 size-5 shrink-0 text-stone-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
-          </svg>
-          <input
-            type="search"
-            name="search"
-            aria-label="Sport, borough or group name"
-            placeholder="Football in Hackney"
-            className="flex-1 min-w-0 px-2 py-2 text-stone-900 placeholder-stone-500 focus:outline-none text-base"
-          />
-          <button type="submit" className="min-h-11 px-3 sm:px-6 py-2 rounded-lg bg-emerald-700 text-white font-semibold hover:bg-emerald-800 text-sm">
-            Search
-          </button>
+    <div className="text-left">
+      <div className="bg-white rounded-2xl border border-stone-200 p-4 sm:p-5 shadow-sm">
+        <p className="font-bold text-stone-900 text-sm mb-3">Find your next session</p>
+        <HomeSearchFilters sports={sports} boroughs={boroughs} counts={listingCounts(directory)} />
+        <div className="mt-4 pt-4 border-t border-stone-200">
+          <form action="/browse" role="search" aria-label="Search by name or phrase" className="flex gap-2">
+            <div className="flex-1 min-w-0">
+              <label className="sr-only" htmlFor="home-query">Search by sport, area or name</label>
+              <input type="search" id="home-query" name="search"
+                placeholder="e.g. Football in Hackney"
+                className="block w-full min-h-11 rounded-xl px-3 bg-white border border-stone-300 text-base text-stone-900 focus-visible:outline-2 focus-visible:outline-emerald-700" />
+            </div>
+            <button type="submit" className="min-h-11 shrink-0 rounded-xl px-3 text-sm font-semibold border border-emerald-700 text-emerald-800 hover:bg-emerald-50">Search</button>
+          </form>
         </div>
-      </form>
-      <div className="grid grid-cols-2 gap-2 max-w-sm mx-auto md:flex md:flex-wrap md:justify-center md:max-w-none">
-        {examples.map(({ sport, borough, icon }) => {
-          const locations = sportLocations(directory, sport);
-          const choice = locations.find(place => place.borough === borough) ?? locations[0];
+      </div>
+      <div className="flex flex-wrap gap-2 mt-4" aria-label="Popular searches">
+        {examples.map(({sport, borough}) => {
+          const places = sportLocations(directory, sport);
+          const choice = places.find(p => p.borough === borough) ?? places[0];
           if (!choice) return null;
           return (
-            <Link
-              key={sport}
-              href={`/browse?${new URLSearchParams({ sport, borough: choice.borough })}`}
-              className="inline-flex items-center justify-center gap-1 px-1 min-[375px]:px-2 py-2 bg-white border border-stone-200 rounded-full text-xs text-stone-700 hover:border-emerald-500 hover:text-emerald-800"
-            >
-              <span aria-hidden="true" className="hidden min-[375px]:inline">{icon}</span>{sport} in {choice.label}
+            <Link key={sport} href={`/browse?${new URLSearchParams({ sport, borough: choice.borough })}`}
+              className="inline-flex min-h-11 items-center rounded-full border border-emerald-900/20 px-3 text-xs font-medium text-emerald-900 bg-white/80 hover:bg-emerald-100">
+              {sport} in {choice.label} <span className="ml-1 text-emerald-700">({choice.count})</span>
             </Link>
           );
         })}

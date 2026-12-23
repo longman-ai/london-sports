@@ -22,7 +22,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     title: "London Sports Community | Find Sports Groups Across London",
     description:
-      `Find and join local sports groups across all 33 London boroughs. Browse ${groupCountLabel} football, running, tennis, padel, basketball & yoga communities — free, no sign-up.`,
+      `Find and join local sports groups across all 33 London boroughs. Browse ${groupCountLabel} football, running, tennis, padel, basketball & yoga communities — free to browse, no sign-up.`,
     keywords: [
       "london sports groups",
       "sports groups near me london",
@@ -42,7 +42,7 @@ export async function generateMetadata(): Promise<Metadata> {
     metadataBase: new URL("https://londonsportscommunity.co.uk"),
     openGraph: {
       title: "London Sports Community | Find Local Sports Groups Across All 33 Boroughs",
-      description: `Browse ${groupCountLabel} sports groups across every London borough. Football, padel, running, tennis, yoga and more — all free, no sign-up required.`,
+      description: `Browse ${groupCountLabel} sports groups across every London borough. Football, padel, running, tennis, yoga and more — free to browse, no sign-up required.`,
       url: "https://londonsportscommunity.co.uk",
       siteName: "London Sports Community",
       type: "website"
@@ -69,6 +69,9 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${inter.variable} font-sans antialiased`}>
+        {process.env.VERCEL_ENV === 'preview' && (
+          <div className="bg-amber-100 text-amber-950 px-4 py-2 text-center text-xs font-semibold" role="note">Design preview · isolated sample listings, not the live directory.</div>
+        )}
         {children}
       </body>
     </html>

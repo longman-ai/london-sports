@@ -3,6 +3,8 @@ import Footer from '@/components/Footer';
 import Header from '@/components/Header';
 import HomeSearch from '@/components/HomeSearch';
 import Link from 'next/link';
+import Image from 'next/image';
+import GroupCard from '@/components/GroupCard';
 import { SPORTS } from '@/data/sports';
 import { BOROUGHS } from '@/data/boroughs';
 import { getSiteStats, getDirectory } from '@/lib/stats';
@@ -31,7 +33,7 @@ export default async function Home() {
 
   const totalGroups = stats.totalGroups;
   const totalSports = SPORTS.length;
-  const totalBoroughs = BOROUGHS.length;
+  const coveredBoroughs = Object.keys(stats.boroughCounts).length;
 
   const topBoroughs = BOROUGHS.map((b) => ({
     name: b.name,
@@ -52,44 +54,53 @@ export default async function Home() {
       <Header transparent />
 
       <main className="w-full flex flex-col items-center">
-        {/* Hero */}
-        <section className="relative w-full flex justify-center bg-gradient-to-b from-stone-50 to-white">
-          <div className="w-full max-w-6xl px-5 sm:px-8 pt-7 md:pt-14 pb-7 md:pb-10">
-            <div className="text-center max-w-2xl mx-auto">
-              <div className="inline-flex items-center gap-2 mb-4 px-3 py-1.5 bg-emerald-50 rounded-full border border-emerald-200">
-                <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                <span className="text-xs font-semibold text-emerald-700">
-                  {totalGroups} groups across {totalBoroughs} boroughs
-                </span>
+        {/* Hero: lead with the user's next action. Existing brand photography is illustrative. */}
+        <section className="w-full bg-[#eaf4ed] border-b border-emerald-100">
+          <div className="max-w-6xl mx-auto px-4 min-[375px]:px-5 sm:px-8 pt-6 pb-8 md:py-12">
+            <div className="grid lg:grid-cols-[1.06fr_0.94fr] gap-6 lg:gap-12 items-center">
+              <div className="min-w-0">
+                <p className="inline-flex items-center gap-2 mb-3 text-xs font-bold tracking-wider uppercase text-emerald-900">
+                  <span className="size-2 rounded-full bg-emerald-700" aria-hidden="true" /> London's community sports directory
+                </p>
+                <h1 className="text-[2.1rem] min-[375px]:text-[2.4rem] sm:text-5xl lg:text-[3.8rem] leading-[1.05] tracking-[-0.045em] font-extrabold text-stone-950">
+                  Find your sport.<br className="hidden sm:block"/> <span className="text-emerald-800">Find your people.</span>
+                </h1>
+                <p className="text-stone-700 text-sm sm:text-base max-w-xl leading-relaxed mt-4 mb-5">
+                  Discover local sports groups, casual games and venues in London. Search by sport or borough, see who can play and contact organisers directly.
+                </p>
+                <HomeSearch />
+                <p className="mt-4 flex flex-wrap items-center text-xs sm:text-sm font-medium text-emerald-950 gap-x-2 gap-y-1">
+                  <span>Free to browse</span><span aria-hidden="true">·</span>
+                  <span>No account needed</span><span aria-hidden="true">·</span>
+                  <span>{totalGroups} listings in {coveredBoroughs} areas</span>
+                </p>
               </div>
-
-              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 leading-[1.1] text-stone-900 tracking-tight">
-                Find people to
-                <br />
-                <span className="text-emerald-600">play sport with</span>
-                <br />
-                in London
-              </h1>
-
-              <p className="text-base sm:text-lg text-stone-600 max-w-lg mx-auto leading-relaxed mb-5">
-                Find groups by sport, borough or name. Browse for free without an account.
-              </p>
-
-              {/* Search Bar */}
-              <HomeSearch />
+              <figure className="relative min-w-0 rounded-[1.5rem] overflow-hidden min-h-56 sm:min-h-72 lg:min-h-[520px] shadow-sm">
+                <Image src="/images/sports/football.png" fill sizes="(max-width: 1024px) 94vw, 46vw" alt="" className="object-cover object-[50%_48%]" preload />
+                <div className="absolute inset-0 bg-linear-to-t from-black/80 via-black/0 to-black/0"/>
+                <div className="absolute bottom-0 left-0 w-full p-5 sm:p-7 flex items-end gap-4">
+                  <figcaption className="text-white drop-shadow-sm">
+                    <p className="text-xs font-semibold uppercase tracking-widest text-emerald-200">Get out. Get active.</p>
+                    <p className="mt-1 text-xl sm:text-2xl font-bold leading-snug">London is better<br />played together.</p>
+                  </figcaption>
+                  <div aria-hidden="true" className="relative hidden sm:block ml-auto shrink-0 w-24 h-24 lg:w-28 lg:h-28 rounded-2xl overflow-hidden border-2 border-white shadow-lg">
+                    <Image src="/images/sports/running.png" alt="" fill sizes="112px" className="object-cover" />
+                  </div>
+                </div>
+              </figure>
             </div>
           </div>
         </section>
 
         {/* Sports Grid */}
-        <section className="pt-5 pb-10 md:py-12 w-full flex justify-center">
+        <section className="pt-8 pb-10 md:py-12 w-full flex justify-center">
           <div className="w-full max-w-6xl px-5 sm:px-8">
-            <div className="text-center mb-5 md:mb-8">
+            <div className="text-left mb-5 md:mb-8">
               <h2 className="text-2xl md:text-3xl font-bold text-stone-900 mb-2">
                 Choose a sport
               </h2>
               <p className="text-stone-500">
-                Explore {totalSports} sports across London
+                Explore {totalSports} sports across London. Start with the most popular choices.
               </p>
             </div>
             <SportSelector sportCounts={stats.sportCounts} />
@@ -97,7 +108,7 @@ export default async function Home() {
         </section>
 
         {/* Popular Boroughs */}
-        <section className="py-16 md:py-20 bg-white border-y border-stone-200 w-full flex justify-center">
+        <section className="py-10 md:py-14 bg-white border-y border-stone-200 w-full flex justify-center">
           <div className="w-full max-w-6xl px-5 sm:px-8">
             <div className="text-center mb-10">
               <h2 className="text-2xl md:text-3xl font-bold text-stone-900 mb-2">
@@ -132,7 +143,7 @@ export default async function Home() {
         </section>
 
         {/* Recently Listed */}
-        <section className="py-16 md:py-20 w-full flex justify-center">
+        <section className="py-10 md:py-16 w-full flex justify-center">
           <div className="w-full max-w-6xl px-5 sm:px-8">
             <div className="text-center mb-10">
               <h2 className="text-2xl md:text-3xl font-bold text-stone-900 mb-2">
@@ -144,25 +155,7 @@ export default async function Home() {
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {featuredGroups.map((group) => (
-                <Link
-                  key={group.id}
-                  href={`/groups/${group.id}`}
-                  className="bg-white rounded-xl border border-stone-200 p-5 hover:border-emerald-300 hover:shadow-md card-hover transition-all"
-                >
-                  <div className="flex items-start justify-between gap-2 mb-2">
-                    <p className="min-w-0 text-sm font-semibold text-stone-900 line-clamp-2">{group.name}</p>
-                    {group.isVenue && (
-                      <span className="flex-shrink-0 text-xs font-medium px-2 py-0.5 rounded-full bg-stone-100 text-stone-600 border border-stone-200">
-                        Venue
-                      </span>
-                    )}
-                  </div>
-                  <p className="text-xs text-stone-500 mb-2">📍 {group.venue} · {group.area}</p>
-                  <p className="text-xs text-stone-600 line-clamp-2 leading-relaxed mb-3">{group.description}</p>
-                  <span className="inline-block text-xs font-medium px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">
-                    {group.level}
-                  </span>
-                </Link>
+                <GroupCard key={group.id} group={group} />
               ))}
             </div>
             <div className="text-center mt-8">
@@ -187,7 +180,7 @@ export default async function Home() {
               {[
                 { step: '01', title: 'Search or browse', desc: 'Type a sport, pick a borough or look up a group by name.', icon: '🔍' },
                 { step: '02', title: 'Find your group', desc: 'Every listing has location, skill level, and direct contact info.', icon: '📍' },
-                { step: '03', title: 'Get playing', desc: 'Contact the group directly and start playing this week. No middleman.', icon: '🤝' },
+                { step: '03', title: 'Get playing', desc: 'Contact the organiser directly and check the next available session.', icon: '🤝' },
               ].map((item) => (
                 <div key={item.step} className="bg-stone-800/50 rounded-xl p-6 border border-stone-700/50">
                   <div className="text-3xl mb-4">{item.icon}</div>
