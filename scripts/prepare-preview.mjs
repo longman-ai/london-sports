@@ -1,9 +1,9 @@
 import { execFileSync } from 'node:child_process';
 
 // Keep the schema and fixtures strictly inside the approved Vercel PR preview.
-if (process.env.VERCEL_ENV === 'preview') {
-  if (process.env.VERCEL_GIT_COMMIT_REF !== 'codex/london-sports-discovery' ||
-      !process.env.LSC_PREVIEW_DATABASE_URL ||
+if (process.env.VERCEL_ENV === 'preview' &&
+    process.env.VERCEL_GIT_COMMIT_REF === 'codex/london-sports-discovery') {
+  if (!process.env.LSC_PREVIEW_DATABASE_URL ||
       !process.env.LSC_PREVIEW_DATABASE_URL_POOLED) {
     throw new Error('Isolated preview database and expected PR branch are required');
   }
