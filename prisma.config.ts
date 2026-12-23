@@ -14,6 +14,8 @@ export default defineConfig({
     seed: "tsx prisma/seed.ts",
   },
   datasource: {
-    url: process.env["POSTGRES_URL_NON_POOLING"],
+    url: process.env.VERCEL_ENV === "preview"
+      ? process.env.LSC_PREVIEW_DATABASE_URL
+      : process.env.POSTGRES_URL_NON_POOLING,
   },
 });
