@@ -1,228 +1,98 @@
-# Reel Scripts - Batch 1 (First 8 Reels)
+# Reel scripts — Batch 1 v2 (8 high-intent videos)
 
-> Ready to record. Each script has: hook text (on screen), voiceover, visuals, and CTA.
-> Target: 15-30 seconds each. Casual tone, like talking to a mate.
+**Drafts; not scheduled.** Each source/fee/session date was reviewed for the 23 Dec initial plan where stated; recheck the organiser within 24 hours of posting. Christmas/New Year changes are likely. Record current *production* page only, never preview fixtures. Use one CTA. Do not show unauthorised footage or imply a collaboration. On TikTok, use “Search London Sports Community” if the profile has no clickable link. For Instagram, use an appropriate profile link or Story link sticker for the exact destination.
 
----
+## R01 — Find a football game in Hackney
+**Format / length:** Founder voice or text-led 15–20 sec.
+**Hook on screen:** “Want to play football in Hackney?”
+**Voiceover:** “You don't need to search five different websites. Pick Football, then Hackney. Our free directory shows the local options, what each one is for, and the organiser's link. Six listings as of today. Check entry requirements before you go.”
+**Shots:** 0–2s own local pitch exterior/graphic; 2–8s real phone screen sport + borough selection; 8–15s show result count, two real cards (not imply every one is casual); 15–20s link end card.
+**Caption:** “Football in Hackney? Find clubs, games and venues in one place. Free to browse. Check the organiser's details before you travel.”
+**CTA / destination:** [Football in Hackney](https://www.londonsportscommunity.co.uk/football-hackney). 
+**Tags:** #Hackney #LondonFootball #SocialFootball #LondonSportsCommunity
+**Check:** recheck six-listing count or remove the number; distinguish youth club, venue, sessions. Never direct people to FC Urban if schedule has no confirmed games.
 
-## Reel 1: Launch Announcement
-**Format:** How-To Walkthrough
-**Post:** Monday 12:30
+## R02 — New to London? Your first running group
+**Format / length:** Relatable first-session reel, 20–25 sec.
+**Hook:** “New to London and don't know who to run with?”
+**Voiceover:** “Start with a run where the pace and meeting point suit you. Ask if beginners can join, check whether you need to register, and try a session that works around your week. We've put local running options into one free guide.”
+**Shots:** 0–2s trainer/laces or own walking footage; 2–8s text “Pace / Meeting point / Registration”; 8–18s scroll the live guide and directory; 18–23s CTA.
+**Caption:** “First run club? Check the pace, distance and meeting point; you don't have to commit to one forever. Find options in our London beginner running guide.”
+**CTA:** [Beginner running guide](https://www.londonsportscommunity.co.uk/blog/best-running-clubs-london-beginners).
+**Tags:** #LondonRunning #BeginnerRunning #NewToLondon #LondonSportsCommunity
+**Check:** verify guide links remain active and individual entry rules. Avoid promising no pace pressure across all clubs.
 
-**Hook text (on screen):**
-`I built a free directory of every sports group in London`
+## R03 — £6 badminton in Swiss Cottage
+**Format / length:** “What does £6 get you?” useful local guide, 15–25 sec.
+**Hook:** “£6 for two hours of badminton in Camden?”
+**Voiceover:** “Swiss Cottage Leisure Centre advertises instructed drop-in badminton for ages 16 and up. The usual sessions are Wednesday six to eight and Friday eight to ten, with equipment provided. As listed by Better, £6 for two hours. Book ahead and check the holiday timetable.”
+**Shots:** 0–2s bold price/area overlay over own racket/illustrative court shot; 2–7s public listing; 7–15s cost, 16+, usual times, Swiss Cottage station; 15–20s organiser source/CTA.
+**Caption:** “Camden badminton: Swiss Cottage offers a coached drop-in option. Better listed £6/2 hours when checked 23 Dec. Check the current timetable and availability before booking. Ages 16+.”
+**CTA:** [Listing](https://www.londonsportscommunity.co.uk/groups/lsc-20261223-01).
+**Source:** [Better programme](https://www.better.org.uk/leisure-centre/london/camden/swiss-cottage-leisure-centre/badminton). [Venue / transport](https://www.better.org.uk/leisure-centre/london/camden/swiss-cottage-leisure-centre).
+**Tags:** #Camden #SwissCottage #LondonBadminton #LondonSportsCommunity
+**Check:** actual price/schedule and opening dates day of posting; if altered, update text or omit price; not a real-time vacancy claim.
 
-**Voiceover:**
-"So I built this thing. It's a free directory of every sports group in London. Football, running, tennis, padel, whatever. You pick your sport, pick your borough, and it shows you exactly where to go. No sign-ups, no ads, completely free. Over 150 groups and counting."
+## R04 — Three places to look for solo football in Southwark
+**Format / length:** 3-option guide, 20–30 sec.
+**Hook:** “No team? Three Southwark football locations to check.”
+**Voiceover:** “Footy Addicts lists individual-booking games at City of London Academy in Bermondsey, Harris Academy Peckham and JAGS in North Dulwich. Look up the exact game, fee, pitch and who it's for. You don't need to organise a full team.”
+**Shots:** 0–2s text + own ball/boots; 2–15s three venue names with postcode/area, short listing scroll; 15–23s show organiser link and remind check fixtures.
+**Caption:** “Bermondsey, Peckham or North Dulwich? These listed Footy Addicts venues offer individually bookable games. Pick a fixture and confirm the current price, age/eligibility and availability.”
+**CTA:** [Southwark football](https://www.londonsportscommunity.co.uk/football-southwark).
+**Sources:** [Bermondsey](https://footyaddicts.com/football-venues/340-city-of-london-academy-southwark-london), [Peckham](https://footyaddicts.com/football-venues/1564-harris-academy-peckham-greater-london), [North Dulwich](https://footyaddicts.com/football-venues/280).
+**Tags:** #Southwark #Peckham #Bermondsey #LondonFootball #LondonSportsCommunity
+**Check:** ensure each organiser has an upcoming fixture. If not remove that venue or label “venue, check schedule”; no “games this week” without dates.
 
-**Visuals:**
-1. Open londonsportscommunity.co.uk on phone (2 sec)
-2. Tap "Football" - show groups loading (3 sec)
-3. Tap "Running" - show groups (3 sec)
-4. Tap a borough filter - show results (3 sec)
-5. Scroll through a few groups (3 sec)
-6. End card: "Link in bio - it's free" (2 sec)
+## R05 — A football pitch isn't the same as a football group
+**Format / length:** Compare two listing types, 15–20 sec.
+**Hook:** “Going alone? Don't accidentally book an entire pitch.”
+**Voiceover:** “Some listings let you book a place in someone else's game. Others, like Burgess Park pitch hire, are for your own group. The new cards tell you which is which. Pick the type you need and check availability with the organiser.”
+**Shots:** Split screen real [Footy Addicts Bermondsey listing] versus [Burgess Park venue listing]; on-screen labels “Individual game” and “Bring a group”.
+**Caption:** “Group or venue? One is for joining a game; the other is for reserving space. The directory makes the distinction.”
+**CTA:** [Southwark football listings](https://www.londonsportscommunity.co.uk/football-southwark).
+**Sources:** [Game venue](https://www.londonsportscommunity.co.uk/groups/lsc-20261223-07), [Burgess Park](https://www.londonsportscommunity.co.uk/groups/lsc-20261223-10), [Council bookings](https://www.southwark.gov.uk/culture-and-sport/leisure-and-sport/sports-facilities-parks-and-open-spaces/outdoor-sports-pitches).
+**Tags:** #LondonFootball #Southwark #CasualFootball #LondonSportsCommunity
+**Check:** no pitch booking or payment made. Confirm council process.
 
-**Caption:**
-Built this because finding sports groups in London shouldn't be this hard. 150+ groups, 12 sports, every borough. Free forever.
+## R06 — Which Camden badminton session fits you?
+**Format / length:** Compare options, 20–30 sec.
+**Hook:** “Camden badminton: social drop-in or competitive club?”
+**Voiceover:** “Swiss Cottage has an instructed social drop-in. Goslings' Thursday Talacre session is for all levels and is LGBTQIA+ inclusive; booking is through Spond. Crescent is league standard and you arrange a guest trial. Choose based on experience, not just distance.”
+**Shots:** 0–2s question; 2–16s three exact cards; 16–25s highlight level, member/guest rules, direct links.
+**Caption:** “Three different badminton options in Camden. Choose the level and format that suits you, then check the booking rules. A competitive trial isn't the same as a social drop-in.”
+**CTA:** [Camden badminton](https://www.londonsportscommunity.co.uk/badminton-camden).
+**Sources:** [Swiss Cottage](https://www.better.org.uk/leisure-centre/london/camden/swiss-cottage-leisure-centre/badminton), [Goslings sessions](https://www.goslingsbadminton.com/come-and-play), [Crescent FAQ](https://crescentbadminton.co.uk/faq/).
+**Tags:** #Camden #BadmintonLondon #SocialBadminton #LondonSportsCommunity
+**Check:** verify membership trial limits and exact eligibility; only use group imagery with permission.
 
-**Hashtags:** #LondonSports #SportsinLondon #LondonFitness #ThingsToDoInLondon #NewToLondon #LDNSports #ActiveLondon
+## R07 — Rotherhithe football for women and non-binary adults
+**Format / length:** Checked organiser guide; optional Collab if invited/accepted, 20–25 sec.
+**Hook:** “Want friendly football in Rotherhithe without a team?”
+**Voiceover:** “Gals FC Rotherhithe runs a friendly, non-competitive session for women and non-binary adults. Beginners are welcome. It normally meets Wednesday at seven; membership and pitch fees apply. Check their sign-up and current spaces before going.”
+**Shots:** 0–3s area/eligibility text; 3–13s listing and organiser info, no unauthorised footage; 13–20s CTA. If organiser agrees, replace screen capture with directly supplied footage and clearly identify collaboration.
+**Caption:** “Rotherhithe football for women and non-binary adults 18+. Beginners welcome, sign up individually; fees and availability vary. See the organiser's current details.”
+**CTA:** [Gals FC listing](https://www.londonsportscommunity.co.uk/groups/lsc-20261223-06).
+**Source:** [Gals FC Rotherhithe](https://www.galsfc.com/games/london-rotherhithe-se16).
+**Tags:** #Rotherhithe #WomensFootball #LondonFootball #LondonSportsCommunity
+**Check:** current eligibility, fee, date and sign-up. No implication of affiliation without organiser agreement.
 
----
+## R08 — Harrow badminton: start with the right format
+**Format / length:** Practical local carousel-to-reel, 20–25 sec.
+**Hook:** “Where to start badminton in Harrow?”
+**Voiceover:** “N&P advertises beginner and intermediate adult play and coaching at Harrow Leisure Centre. Bentley Wood has adult training after registration. If you've already got a playing partner, there's public court hire at Harrow Leisure Centre and Aspire. Pick the kind of session you want first.”
+**Shots:** 0–2s “Harrow badminton”; 2–15s show the four listings; 15–20s CTA and “Confirm times and costs”.
+**Caption:** “Harrow: coaching, social play or court hire? Find the right type for your level before booking. Check current timetable and fees with each venue.”
+**CTA:** [Harrow badminton](https://www.londonsportscommunity.co.uk/badminton-harrow).
+**Sources:** [N&P adult sessions](https://www.np-badminton.club/adult-sessions), [Play badminton](https://www.playbadminton.club/bentley-wood-high-school), [Aspire](https://www.aspireleisurecentre.org.uk/badminton?title=badminton), [Everyone Active](https://www.everyoneactive.com/centre/harrow-leisure-centre/).
+**Tags:** #Harrow #Stanmore #BadmintonLondon #LondonSportsCommunity
+**Check:** programme and capacity recheck; do not advertise coaching as free.
 
-## Reel 2: POV - Football
-**Format:** POV: Your Mate Asks
-**Post:** Wednesday 17:30
+## Reusable templates for later videos
+- “Can you go alone?” — problem first, verified one-person sign-up, eligibility and organiser link, caveats.
+- “What does £X get you?” — source-confirmed date/price, exactly what's included, membership fee if any, check availability; use only if current.
+- “First session” — two or three practical steps, show a genuine page, do not imply guaranteed membership.
+- “Meet the organiser” — approved person/footage, one real quote recorded with consent, honest session details, collaborative distribution only after acceptance.
+- “We corrected this listing” — what was previously unclear, what changed, source and last checked, no public naming/shaming.
 
-**Hook text (on screen):**
-`POV: your mate asks where to play football in London`
-
-**Voiceover:**
-"Your mate asks where to play football in London. Don't send him a dodgy Google search. Just send him this. Fifteen football groups, casual kickabouts, five-a-side, seven-a-side, all across London. Pick your area, find a game, turn up."
-
-**Visuals:**
-1. Hook text on emerald background (2 sec)
-2. Screen recording: tap Football on the site (2 sec)
-3. Scroll through football groups slowly (5 sec)
-4. Tap on one group, show details (3 sec)
-5. Quick montage: tap 2 more groups (3 sec)
-6. End card (2 sec)
-
-**Caption:**
-Next time someone asks "where can I play football in London?" - just send them this link. 15 groups and counting.
-
-**Hashtags:** #LondonFootball #5aside #7aside #CasualFootball #LondonSports #FootballLondon #SundayLeague
-
----
-
-## Reel 3: Borough Spotlight - Hackney
-**Format:** Borough Spotlight
-**Post:** Friday 12:30
-
-**Hook text (on screen):**
-`Every sports group I found in Hackney`
-
-**Voiceover:**
-"Here's every sports group I could find in Hackney. You've got football at London Fields, running clubs through Victoria Park, tennis on the marshes, and a few more. All listed in one place, all free to browse."
-
-**Visuals:**
-1. Google Maps zoom into Hackney (2 sec)
-2. Screen recording: filter by Hackney on the site (2 sec)
-3. Scroll through Hackney groups (6 sec)
-4. Tap into one group for details (3 sec)
-5. Text overlay: "Which borough next?" (2 sec)
-6. End card (2 sec)
-
-**Caption:**
-Hackney has some of the best spots in London for sports. All listed free on the site. Which borough should I do next? Drop it below.
-
-**Hashtags:** #Hackney #HackneySports #LondonFields #VictoriaPark #EastLondon #LondonSports #SportsinHackney
-
----
-
-## Reel 4: Running Groups
-**Format:** Sport Guide
-**Post:** Sunday 10:00
-
-**Hook text (on screen):**
-`Best running groups in London (there's 16 of them)`
-
-**Voiceover:**
-"London has some unreal running groups and I've listed all of them. Park runs, track sessions, social jogs, night runs. Sixteen groups across the city. Some are free, some have a small fee, all of them are way better than running alone."
-
-**Visuals:**
-1. Hook text with running emoji overlay (2 sec)
-2. Screen recording: tap Running on the site (2 sec)
-3. Scroll through running groups slowly (6 sec)
-4. Tap on a popular one, show details (3 sec)
-5. Quick cuts of 2 more groups (3 sec)
-6. End card (2 sec)
-
-**Caption:**
-Running alone in London? You don't have to. 16 groups listed and growing. Free directory, link in bio.
-
-**Hashtags:** #LondonRunning #RunningClub #LondonRunClub #ParkRun #RunLondon #RunningCommunity #LondonFitness
-
----
-
-## Reel 5: POV - New to London
-**Format:** POV: Your Mate Asks
-**Post:** Monday 12:30
-
-**Hook text (on screen):**
-`POV: you just moved to London and want to meet people through sport`
-
-**Voiceover:**
-"You've just moved to London, you don't know anyone, and you want to meet people. Honestly? Sport is the fastest way. I put together a directory of over 150 groups. Football, running, tennis, padel, climbing, whatever you're into. Pick your borough, find a group, and just show up. Everyone's been the new person."
-
-**Visuals:**
-1. Hook text on screen (2 sec)
-2. London skyline or tube clip (2 sec)
-3. Screen recording: browse by sport on the site (4 sec)
-4. Filter by a borough (3 sec)
-5. Show 3-4 different sport groups quickly (4 sec)
-6. End card: "Free directory - link in bio" (2 sec)
-
-**Caption:**
-Moving to London is exciting but lonely. Sport is the fastest way to build a crew. 150+ groups, all free to browse. Link in bio.
-
-**Hashtags:** #NewToLondon #MovingToLondon #LondonLife #MeetPeopleLondon #LondonSports #LondonCommunity #MakeFriendsLondon
-
----
-
-## Reel 6: Padel Courts
-**Format:** Sport Guide
-**Post:** Wednesday 17:30
-
-**Hook text (on screen):**
-`Where to play padel in London (it's everywhere now)`
-
-**Voiceover:**
-"If you haven't tried padel yet, you're about to. It's the fastest growing sport in London right now. I've listed five padel groups and courts across the city. Some do social sessions for beginners, some are more competitive. All on the site, free to browse."
-
-**Visuals:**
-1. Hook text (2 sec)
-2. Screen recording: tap Padel on the site (2 sec)
-3. Scroll through padel groups (5 sec)
-4. Tap on one, show details (3 sec)
-5. Text: "Fastest growing sport in London" (2 sec)
-6. End card (2 sec)
-
-**Caption:**
-Padel is taking over London and honestly it's deserved. Five groups listed so far. Know more? DM us and we'll add them.
-
-**Hashtags:** #PadelLondon #Padel #PadelTennis #LondonPadel #PadelCourt #RacketSports #LondonSports
-
----
-
-## Reel 7: Borough Spotlight - Southwark
-**Format:** Borough Spotlight
-**Post:** Friday 12:30
-
-**Hook text (on screen):**
-`Sports groups in Southwark you probably didn't know about`
-
-**Voiceover:**
-"Southwark is packed with sports if you know where to look. Football near Burgess Park, running along the Thames, tennis in Dulwich. I've found every group I could and listed them all in one place. Check it out."
-
-**Visuals:**
-1. Google Maps zoom into Southwark (2 sec)
-2. Screen recording: filter by Southwark (2 sec)
-3. Scroll through groups (5 sec)
-4. Tap one group, show detail (3 sec)
-5. Text: "Which borough next?" (2 sec)
-6. End card (2 sec)
-
-**Caption:**
-Southwark is underrated for sports. Three groups listed so far but we're adding more every week. Drop your favourites below.
-
-**Hashtags:** #Southwark #SouthLondon #BurgessPark #Dulwich #SouthwarkSports #LondonSports #SE1
-
----
-
-## Reel 8: "10 Seconds" Speed Demo
-**Format:** How-To Walkthrough
-**Post:** Sunday 10:00
-
-**Hook text (on screen):**
-`Find a sports group near you in 10 seconds`
-
-**Voiceover:**
-"Ten seconds. That's all it takes. Open the site. Pick your sport. Pick your area. Done. You've got a list of every group near you. Free, no sign-up, no app to download. Just a website that does what it says."
-
-**Visuals:**
-1. Timer overlay starts at 10 (on screen the whole time)
-2. Open the website (2 sec)
-3. Tap a sport (2 sec)
-4. Tap a borough (2 sec)
-5. Groups appear (2 sec)
-6. Timer hits 0 - "Done." text overlay (2 sec)
-7. End card (2 sec)
-
-**Caption:**
-No app. No sign-up. No ads. Just a free directory that works. 10 seconds to find your next group. Link in bio.
-
-**Hashtags:** #LondonSports #FindYourGroup #LondonFitness #ActiveLondon #SportsinLondon #FreeDirectory #LondonLife
-
----
-
-## Production Notes
-
-**Record in this order to be efficient:**
-1. All screen recordings first (browse the site for each reel back to back)
-2. All Google Maps zoom clips (Hackney, Southwark)
-3. All voiceovers in one sitting
-4. Then edit in FCP using the template
-
-**Voiceover energy guide:**
-- Reel 1 (launch): Proud but casual. "I made this cool thing"
-- Reel 2 (POV football): Laddish, like texting your group chat
-- Reel 3 (Hackney): Local knowledge vibes
-- Reel 4 (running): Encouraging, community feel
-- Reel 5 (new to London): Warm, empathetic
-- Reel 6 (padel): Hype, trend-aware
-- Reel 7 (Southwark): Discovery, "hidden gems"
-- Reel 8 (speed demo): Punchy, fast energy matching the timer
-
-**Total recording time estimate:** ~45 min screen captures + ~20 min voiceover
-**Total edit time estimate:** ~2-3 hours in FCP
+For each, use a matching landing URL, a single CTA and up to five relevant tags. Use the tracking scheme in launch-pack.md. All planned posts remain drafts until publication is authorised.

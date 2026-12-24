@@ -1,707 +1,77 @@
-# London Sports Community — Social Media Launch Pack
+# London Sports Community — Social media playbook v2
+**23 December 2026 · Draft for review · Organic-first · 30-day pilot**
 
-> **Platforms:** Instagram + TikTok
-> **Tone:** Friendly, community-focused, like a mate who knows all the good sports groups
-> **Target audience:** 20-40 year olds in London looking for social sports
+## 1. Objective and positioning
+The product is a directory, not a booking platform or an event organiser. Its promise: **Find your sport. Find your people.** A Londoner should be able to discover a relevant option and understand the next step without hunting across five apps. Browsing the directory is free; the organiser may charge, require registration, have eligibility criteria or be full.
 
----
+As of 23 Dec 2026 the live directory contains **173 listings, 12 sports and entries across all 33 London areas**. Running: 62; football: 33; badminton: 13. These are directory counts, not verified active-event counts or market-size estimates. The 14 newly added listings have practical details where researched; many older records need checks. Before publishing any post, recheck the relevant listings and actual organiser's public schedule, price, eligibility, entry method and holiday cancellations. Never say every group is listed, all groups accept newcomers, all sessions are free, or a booking is guaranteed.
 
-## 1. Profile Setup
+**Primary audience:** Londoners who want social sport but don't have a team or playing partners; especially people new to the city and adults returning to sport. The practical job is finding a viable session near home/work. Secondary audience: organisers who want appropriate new players and accurate listings.
 
-### Username Suggestions
-| Priority | Username | Notes |
-|----------|----------|-------|
-| 🥇 1st | `@ldnsportscommunity` | Matches domain, clear, professional |
-| 🥈 2nd | `@ldnsportscommunity` | Shorter, recognisable LDN abbreviation |
-| 🥉 3rd | `@londonsportscom` | Compact alternative |
-| 4th | `@sportsinlondon_` | Descriptive, SEO-friendly |
+**Positioning versus alternatives:** avoid being another generic fitness inspiration account. Football-only booking platforms are useful (e.g. [Footy Addicts](https://footyaddicts.com/)); multi-sport discovery competitors such as [FitHere](https://fithere.com/cities/london/groups) exist. Our differentiator is useful, checked neighbourhood information, across sports, with direct organiser links. We can send a visitor to an organiser rather than competing with them for the booking.
 
-**Recommendation:** Go with `@ldnsportscommunity` on both platforms for brand consistency. It matches the website and is immediately clear.
+## 2. Channel decisions and brand
+- **Instagram first:** local guide carousels, short original videos, Stories with destination stickers, and permission-based Collabs with relevant organisers. A Collab is not a partnership until the other account accepts.
+- **TikTok second:** reuse a clean 9:16 edit with platform-specific caption/CTA. Use local intent in the first sentence and on-screen text. Check whether the actual TikTok profile can add a website link: account type and eligibility matter; if unavailable, say “Search London Sports Community” and show the domain, not “link in bio”.
+- **Reddit/Facebook/WhatsApp:** respond where relevant and permitted by group rules; add actual helpful information first, disclose affiliation, and only share a link if permitted/relevant. No unsolicited mass DMs, group scraping, auto-comments, paid followers or follow/unfollow quotas. No new channel until the pilot is sustainable.
+- **Owned site:** use the matching sport/borough or group detail URL rather than a generic homepage when possible. Verify account ownership/handle before linking to an account from the site. Longer term, build an owned /start page for a few current destinations if platform profile links are limiting. No need for a third-party link hub yet.
 
-### Bio Copy
+Username proposal: @ldnsportscommunity (check availability and ownership in both apps; the previous list duplicated this suggestion). Display name: **London Sports Community | London sport** (check current character limits in-app). If account already exists, preserve it rather than starting again. Profile image: existing LS emerald monogram, profile-pics/001-minimal-modern-social-media-profile-pict.png, which has generous margin for a circular crop. Keep emerald #059669, stone/white background, high-contrast type, real people and accurate place names. Don't need to show founder's face: voice, original filming, hands/phone demo or text-led guides all work. Use a founder introduction only if comfortable; no invented testimonials.
 
-**Instagram** (150 chars max):
-```
-Find your sports group in London 🏃‍♂️⚽🎾
-150+ groups across 33 boroughs & 12 sports
-Free directory — browse now 👇
-```
-(148 characters)
+Suggested IG bio (verify in-app):
+Find your sport. Find your people.
+Local games, clubs & venues across London.
+Free to browse • find where to play ↓
 
-**TikTok** (80 chars max):
-```
-London's free sports group directory 🏃‍♂️⚽
-150+ groups · 33 boroughs 👇
-```
-(72 characters)
+Suggested TikTok bio:
+Find your sport. Find your people. London sports directory.
 
-### Link in Bio Strategy
+Pin three useful pieces: (1) How to find a group, (2) beginner/solo guide, (3) latest neighbourhood guide. Highlights: Start here, Local guides, First session, List your group. No fake reviews or unused empty highlights.
 
-**Go direct to the website** — not Linktree. Here's why:
-- You're driving traffic to one destination (the directory)
-- Fewer clicks = higher conversion
-- Builds domain authority via social referral traffic
-- Cleaner, more professional
+## 3. Four repeatable content series
+| Share of editorial effort (starting hypothesis) | Series | Value / primary action |
+|---|---|---|
+| 40% | Play near me | Specific area + sport; cost/level/solo entry; visit matching borough page. |
+| 30% | First session | What to expect, joining alone, beginner anxiety; save/share or visit running beginner guide. |
+| 20% | Meet the organiser | Approved real footage or a checked directory card. Invite consenting organisers to collaborate; direct people to accurate listing. |
+| 10% | Find it in 15 seconds | New filter and listing-card demo; visit the site. |
 
-**Link:** `londonsportscommunity.co.uk`
+Give running and football roughly half of the initial posts; rotate proven Camden/Harrow badminton and Southwark football as high-utility local stories. Test tennis/padel later only after rechecking supply and joining criteria. Do not promote an empty borough/sport combination, or use “near me” as if GPS is implemented: the site currently offers chosen borough/location filters.
 
-**Later (when you have 3+ destinations):** Switch to Linktree or Stan Store with:
-- Browse the directory
-- Read the blog
-- Submit your group
-- Latest borough spotlight
+## 4. Publishing calendar (rolling four weeks)
+Start when accounts and tracking are ready, preferably early January if still planning the launch. Three original short videos per week, repurposed natively to both platforms where appropriate, one derived Instagram carousel, two Stories clusters; make 12 original videos rather than 24 separate shoots. Times in London are hypotheses, not proven “best” times: test Tue 12:30 vs Thu 18:30 vs Sun 10:00, adjust after the account has data. Typical session posts need a fresh schedule check within 24 hours, especially bank holidays.
 
-### Profile Picture
+| Week | Tue (discovery) | Thu (first session) | Sun (collab/utility) | IG carousel + Stories |
+|---|---|---|---|---|
+| 1 | R01: Site demo, Football in Hackney | R02: New to London / beginner running | R03: Swiss Cottage badminton — verified cost, usual times | Running first-session checklist; one poll “what sport/borough?”, one link sticker to Camden |
+| 2 | R04: Southwark football — 3 individual-pay venues | R05: Football groups vs pitch hire | R06: Camden badminton — choose social vs club | Southwark football options; answer two real comments, share checked links |
+| 3 | R07: Gals FC Rotherhithe (eligibility & sign-up) | R08: Find Harrow badminton | R09: Approved organiser story, or a no-footage local guide | “Can I go alone?” carousel; ask for missing sessions via /submit |
+| 4 | R10: Running in Hackney, check listed paces | R11: One listing update explained | R12: Most useful topic from Weeks 1–3 with new evidence | Monthly local round-up; collect questions and measure next actions |
 
-Use the **London Sports Community logo** in emerald green on a **white background**. Ensure:
-- Logo is centred with padding (doesn't touch edges)
-- Readable at small sizes (mobile thumbnail is ~36px)
-- If the full logo is hard to read small, use just the icon/monogram
-- Export at 320×320px minimum
+Use the scripts in reel-scripts-batch-1.md for R01–R08. R09 requires organiser/participant rights and explicit agreement; fallback: checked options shown on the directory, not a false testimonial. R10–R12 require new checks. User comments are prompts for research, not evidence of availability.
 
-### Instagram Highlight Categories
+## 5. Distribution and trust
+- One clear CTA per piece (open the matching listing/page, save a guide, or submit a group). Every destination must work on mobile and match the exact promise. For example: /badminton-camden, /football-southwark, /blog/best-running-clubs-london-beginners or /submit. Avoid publishing “click the link” in an unclickable caption alone.
+- First 1–2 seconds: state the actual problem/local benefit; skip the logo intro. Caption first line: sport + neighbourhood + intent. Use 3–5 specific, relevant hashtags, not blocks of 25 or generic #fyp. Embed understandable captions and high-contrast on-screen text. Meta's [official business guidance](https://gu-in.facebook.com/business/learn/lessons/get-more-instagram-followers-for-your-business) recommends a small relevant set; check the actual posting UI.
+- Partner motion: create an accurate public listing first, invite eligible/willing organisers to correct it, ask for permission to use their footage and whether they want to co-author; make one genuinely useful co-branded post rather than requesting a generic shoutout. Use [Instagram Collabs](https://about.fb.com/news/2023/08/music-and-collabs-on-instagram/) when the other account accepts. Follow up on requested/opted-in contacts, not unsolicited quotas.
+- Outreach tracker: the current CSV is not a reliable inventory of all listings or completed outreach. Rebuild a minimal private tracker with public listing ID, official contact route, permission/basis, date checked, invite status, opt-out, response and asset permission. Don't store personal contact lists or private metrics in a public repository. Before promotional electronic mail/DMs, check UK PECR/UK GDPR and subscriber type; do not assume a club is a corporate subscriber. No outreach until owner approves the recipient/method and message. [ICO guidance](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-direct-marketing-using-electronic-mail/key-concepts-for-direct-marketing-using-electronic-mail/)
+- Content facts: distinguish clubs, sessions and venue hire; use exact source/date plus qualifier; no claim of real people in stock/AI imagery; obtain permission for identifiable players, especially avoid filming children. No false reviews, fake follower counts, pressure to join, or promises about alcohol, safety or fitness.
 
-| Highlight | Cover Colour | Content |
-|-----------|-------------|---------|
-| 🏅 **Sports** | Emerald | Posts/Stories by sport type |
-| 📍 **Boroughs** | Emerald dark | Borough spotlight clips |
-| 🆕 **New Groups** | Emerald light | Newly added groups |
-| 📝 **Blog** | White/emerald | Blog article promos |
-| ➕ **Submit** | Emerald accent | How group owners can list |
-| 💬 **Community** | Emerald | Polls, Q&As, user shoutouts |
+## 6. Measurement before volume
+The current app source does not show a Google Analytics tag or organiser-click event. Check any existing hosting analytics account before assuming there is no data. Search Console measures organic Google Search, not Instagram/TikTok conversions. Do not call website referral visits a ranking signal or guarantee “domain authority”.
 
-Cover design: Simple icons on solid emerald backgrounds, white icon/text. Keep consistent.
+Instrument an approved privacy-conscious first-party measurement approach before scaling. Confirm privacy/cookie disclosures and current [ICO storage/access guidance](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/what-are-the-exceptions/); consent or an applicable, documented exception, where required. Avoid raw search phrases, contact details in events, personal identifiers and ad pixels. Measurement work is proposed, not already installed.
 
----
+**North star:** qualified outbound organiser-link clicks originating from tracked social traffic; these indicate joining intent, not actual attendance, paid bookings or new members.
+- Track tagged landing visits by channel/campaign/week; listing detail views; outbound organiser clicks (public listing ID, sport, area, approved attribution); zero-result searches as aggregated counts by sport/borough; successful group submissions and newsletter sign-ups (aggregate, no emails in analytics). If compliant visit-level deduplication is available, use % of visits with an organiser click; otherwise report event counts per 100 visits, not “conversion rate”. Verify events with test traffic excluded.
+- Use a consistent UTM scheme, e.g. <https://www.londonsportscommunity.co.uk/badminton-camden?utm_source=instagram&utm_medium=organic_social&utm_campaign=jan_discovery_pilot&utm_content=r03_camden_badminton>. Use source tiktok for TikTok and partner-specific approved public IDs when appropriate. Profile links shared by many posts measure channel/week, not individual post performance. Stories and unique partner links can provide post attribution where actually used. [Google Analytics UTM guidance](https://support.google.com/analytics/answer/10917952?hl=en-uk).
+- Until instrumentation is verified, use native profile/link taps, reach, saves/shares and opt-in organiser responses; mark missing website numbers N/A, never zero by assumption. Track weekly via measurement-template.csv, kept private once populated.
 
-## 2. Content Calendar — First 2 Weeks
+**30-day pilot targets are planning goals, not a forecast:** 12 original reels, 4 carousels, 8 Story clusters, 4 permission-based organiser collaborations proposed, 2 accepted as a stretch; target 100 tagged visits and 20 organiser-click events after instrumented launch. No paid media initially. Likes/followers/views are diagnostics, not success. Review actual funnel weekly; if reach is weak after three comparable posts, test hook; if profile visits high but clicks low, inspect profile CTA; if fewer than 30 measurable visits after six posts, check links/account eligibility/attribution before increasing frequency. If 100+ tagged visits and organiser-click intent is low, check landing pages, trust and eligibility. Compare series using median saves/shares per 1,000 reach and outbound events where attribution is reliable. Keep experiment sample sizes explicit; small samples are directional rather than proof. Repeat the best content using a new borough or question, not a duplicate clip.
 
-### Week 1: Launch Week
-
----
-
-#### Day 1 — Monday
-- **Platform:** Both
-- **Type:** Reel (IG) + TikTok
-- **Pillar:** Launch Announcement
-- **Topic:** "We just built a free directory of every sports group in London"
-- **Post time:** 12:30 PM GMT
-
-**Caption (IG):**
-```
-We just launched London Sports Community 🎉
-
-A completely free directory to help you find sports groups across all 33 London boroughs.
-
-Whether you're into football, padel, running, tennis, basketball or something else — we've listed 150+ real groups you can actually join.
-
-No subscriptions. No gimmicks. Just a simple way to find your people and play sport.
-
-Browse the full directory — link in bio 👆
-
-Built by Londoners, for Londoners. What sport are you looking for? Drop it below 👇
-
-#londonsportscommunity #londonsports #londonfitness #sportsgroups #londonlife #thingstodoinlondon #londonfootball #londonrunning #londontennis #londonpadel #londonbasketball #fitnesslondon #londoncommunity #socialsports #findyoursport #londonactivities #sportslondon #getactive #londonevents #sportscommunity #joinalocalteam #londonsportclubs #playsport #londonboroughs #activelondon
-```
-
-**TikTok caption:**
-```
-We just built a free directory of every sports group in London 🏃‍♂️⚽🎾 150+ groups across 33 boroughs. Link in bio to browse! #londonsports #londonlife #thingstodoinlondon #sportsgroups #londontiktok #fyp #london
-```
-
----
-
-#### Day 2 — Tuesday
-- **Platform:** Instagram
-- **Type:** Carousel (10 slides)
-- **Pillar:** Sport Guide
-- **Topic:** "Find Your Sport" — 12 sports available on the directory
-- **Post time:** 6:00 PM GMT
-
-**Caption:**
-```
-12 sports. 33 boroughs. 150+ groups. One directory. 🏟️
-
-Swipe through to find your sport 👉
-
-Whether you played at uni and want to get back into it, or you've just moved to London and want to meet people through sport — we've got you.
-
-Every group listed is real, active, and welcoming new members.
-
-Browse them all — link in bio 🔗
-
-Save this for later 🔖 and send it to someone who needs it!
-
-#londonsportscommunity #londonsports #londonfitness #padellondon #londonfootball #londonrunning #londontennis #londonbasketball #londoncricket #londonbadminton #londonrugby #londonswimming #fitnesslondon #londoncommunity #socialsports #londonlife #londonactivities #getactivelondon #playsportlondon #sportscommunity #thingstodoinlondon #newtoLondon #londonmates #sportsinlondon #joinateam
-```
-
-**Slides:**
-1. "Find Your Sport in London" (title)
-2. ⚽ Football
-3. 🏃 Running
-4. 🎾 Tennis & Padel
-5. 🏀 Basketball
-6. 🏊 Swimming
-7. 🏸 Badminton
-8. 🏉 Rugby
-9. 🏏 Cricket
-10. "150+ groups waiting → londonsportscommunity.co.uk"
-
----
-
-#### Day 3 — Wednesday
-- **Platform:** Both
-- **Type:** Reel + TikTok
-- **Pillar:** Borough Spotlight
-- **Topic:** "Sports in Hackney" (or pick a borough with lots of groups)
-- **Post time:** 12:30 PM GMT
-
-**Caption (IG):**
-```
-Sports in Hackney 📍
-
-One of London's most active boroughs for sport — here's what you can find:
-
-⚽ Football groups
-🏃 Running clubs
-🎾 Tennis sessions
-🏀 Basketball pick-up games
-...and more
-
-All listed on our free directory. Every group is real, active, and taking new members.
-
-Which borough should we spotlight next? Comment below 👇
-
-🔗 Link in bio to browse Hackney groups
-
-#hackney #hackneylife #sportinhackney #londonsportscommunity #londonsports #eastlondon #hackneywick #londonrunning #londonfootball #londonfitness #hackneysports #londonboroughs #thingstodoinhackney #londonlife #londoncommunity #socialsports #findyoursport #getactive #activelondon #playsport #londonactivities #hackneylocal #eastlondonsport #sportscommunity #londongroups
-```
-
----
-
-#### Day 4 — Thursday
-- **Platform:** Instagram
-- **Type:** Story series (5 slides)
-- **Pillar:** Community/Engagement
-- **Topic:** "What sport do you play?" poll + quiz
-- **Post time:** 10:00 AM GMT
-
-**Story sequence:**
-1. "Quick question..." (text)
-2. **Poll:** "Do you play any sport regularly?" → Yes / I want to start
-3. **Quiz:** "How many boroughs does London have?" → 33
-4. **Poll:** "What's your sport?" → Football / Running / Tennis / Other
-5. "Whatever your answer — we've got groups for you 🔗" + link sticker
-
----
-
-#### Day 5 — Friday
-- **Platform:** Both
-- **Type:** Reel + TikTok
-- **Pillar:** Tips & How-To
-- **Topic:** "How to find a sports group near you in London (in 30 seconds)"
-- **Post time:** 5:30 PM GMT
-
-**Caption (IG):**
-```
-Finding a sports group in London used to be a nightmare.
-
-Google? Endless scrolling.
-Facebook groups? Half are dead.
-Reddit? Hit or miss.
-
-So we built a directory that actually works 💡
-
-→ Pick your sport
-→ Pick your borough
-→ Browse real, active groups
-→ Join one today
-
-It's free. No sign-up. No nonsense.
-
-Link in bio to try it 🔗
-
-Tag someone who just moved to London and needs this 👇
-
-#londonsportscommunity #londonsports #londonfitness #newtoLondon #movedtolondon #londonlife #thingstodoinlondon #findyoursport #sportsgroups #londoncommunity #sportslondon #londonactivities #fitnesslondon #socialsports #playsport #getactive #londonboroughs #sportscommunity #londonrunning #londonfootball #londonpadel #londontennis #meetpeopleinlondon #londonmates #joinateam
-```
-
----
-
-#### Day 6 — Saturday
-- **Platform:** Instagram
-- **Type:** Static post (graphic)
-- **Pillar:** Community/Engagement
-- **Topic:** "Tag someone who needs to get back into sport"
-- **Post time:** 11:00 AM GMT
-
-**Caption:**
-```
-We all know someone who says "I really need to start playing sport again" every week 😅
-
-Tag them. No excuses anymore — 150+ groups across London waiting for them.
-
-🔗 londonsportscommunity.co.uk
-
-#londonsportscommunity #londonsports #tagafriend #londonfitness #getactive #londonlife #weekendsport #londoncommunity #socialsports #saturdaysport #playsport #londonactivities #fitnessmotivation #londonmates #sportscommunity #activelondon #thingstodoinlondon #sportslondon #londonweekend #findyoursport #joinalocalteam #londonboroughs #newtoLondon #fitnesslondon #sportsinlondon
-```
-
----
-
-#### Day 7 — Sunday
-- **Platform:** Both
-- **Type:** Reel + TikTok
-- **Pillar:** Sport Guide
-- **Topic:** "Best padel courts in London" (links to blog)
-- **Post time:** 10:00 AM GMT
-
-**Caption (IG):**
-```
-Padel is blowing up in London 🎾🔥
-
-We put together a full guide to the best padel courts across the city — where to play, how to book, and groups to join.
-
-Whether you're a complete beginner or already addicted, there's a court near you.
-
-Full guide on our blog — link in bio 🔗
-
-Playing padel this weekend? Where's your go-to spot? 👇
-
-#padellondon #londonpadel #padel #padeltennis #londonsportscommunity #londonsports #padelcourts #londonfitness #londonlife #thingstodoinlondon #padeladdict #padeluk #londontennis #racketsports #socialsports #londoncommunity #sportslondon #getactive #weekendsport #playsport #londonactivities #padeltime #padelife #sportscommunity #activelondon
-```
-
----
-
-### Week 2: Build Momentum
-
----
-
-#### Day 8 — Monday
-- **Platform:** Both
-- **Type:** Reel + TikTok
-- **Pillar:** Group Spotlight
-- **Topic:** Feature a popular listed football group
-- **Post time:** 12:30 PM GMT
-
-**Caption (IG):**
-```
-Group Spotlight 🔦
-
-[GROUP NAME] — [Borough]
-
-⚽ [Brief description: e.g. "Casual 5-a-side every Wednesday and Sunday. Mixed abilities welcome. Been going 3 years strong."]
-
-This is one of 150+ groups on our directory. Real groups, real people, actually active.
-
-Know a group that should be listed? DM us or submit via the site 💬
-
-🔗 Link in bio to browse all groups
-
-#londonfootball #londonsportscommunity #londonsports #5aside #footballlondon #londonfitness #londonlife #socialsports #londoncommunity #sundayleague #casualfootball #londonboroughs #joinalocalteam #playsport #getactive #footballgroups #sportscommunity #londonactivities #londonfootballgroups #thingstodoinlondon #sportslondon #fitnesslondon #meetpeopleinlondon #londonmates #activelondon
-```
-
----
-
-#### Day 9 — Tuesday
-- **Platform:** Instagram
-- **Type:** Carousel (8 slides)
-- **Pillar:** Tips & How-To
-- **Topic:** "5 ways to meet people in London through sport"
-- **Post time:** 6:00 PM GMT
-
-**Caption:**
-```
-Just moved to London? Or been here years and still don't know your neighbours? 😂
-
-Sport is genuinely one of the best ways to build a social circle in this city. Here's how 👇
-
-1️⃣ Join a casual group — no tryouts, just turn up
-2️⃣ Try a sport you've never played (padel anyone?)
-3️⃣ Go to the same session weekly — consistency builds friendships
-4️⃣ Use our directory to find groups near you
-5️⃣ Say yes to the post-game pint 🍺
-
-Save this 🔖 and share with someone who needs to hear it.
-
-🔗 Link in bio to browse 150+ groups
-
-#newtoLondon #movedtolondon #londonlife #meetpeopleinlondon #londonfriends #londonsportscommunity #londonsports #socialsports #londonfitness #londoncommunity #londonactivities #makingfriendsinlondon #londonmates #sportscommunity #thingstodoinlondon #adultfriendship #londonboroughs #playsport #getactive #joinateam #findyoursport #sportslondon #fitnesslondon #londongroups #activelondon
-```
-
----
-
-#### Day 10 — Wednesday
-- **Platform:** Both
-- **Type:** Reel + TikTok
-- **Pillar:** Borough Spotlight
-- **Topic:** "Sports in Southwark" (or another group-rich borough)
-- **Post time:** 12:30 PM GMT
-
-**Caption (IG):**
-```
-Sports in Southwark 📍
-
-From Bermondsey to Peckham to Elephant & Castle — Southwark's got a proper sports scene:
-
-🏃 Running clubs along the Thames
-⚽ 5-a-side at Burgess Park
-🎾 Tennis and padel courts
-🏀 Basketball sessions
-
-All the groups listed on our free directory.
-
-Drop a 📍 if Southwark is your borough!
-
-🔗 Link in bio to browse
-
-#southwark #peckham #bermondsey #camberwell #londonsportscommunity #londonsports #southlondon #sportinsouthwark #londonrunning #londonfootball #londonlife #londonboroughs #londoncommunity #socialsports #thingstodoinpeckham #southlondonsport #londonfitness #getactive #playsport #sportscommunity #londonactivities #sportslondon #activelondon #londongroups #findyoursport
-```
-
----
-
-#### Day 11 — Thursday
-- **Platform:** Instagram
-- **Type:** Story series
-- **Pillar:** Behind the Scenes
-- **Topic:** "How we built this directory + what's coming next"
-- **Post time:** 11:00 AM GMT
-
-**Story sequence:**
-1. "A little behind the scenes..." 
-2. "We spent months researching and listing every sports group we could find across London"
-3. "150+ groups. 12 sports. 33 boroughs. All free to browse."
-4. **Poll:** "What should we add next?" → More sports / Events calendar / App
-5. "We're just getting started. Thanks for the support ❤️" + link sticker
-
----
-
-#### Day 12 — Friday
-- **Platform:** Both
-- **Type:** Reel + TikTok
-- **Pillar:** Sport Guide
-- **Topic:** "Running clubs for beginners in London" (links to blog)
-- **Post time:** 5:30 PM GMT
-
-**Caption (IG):**
-```
-Want to start running but hate doing it alone? 🏃‍♂️
-
-London has some incredible running clubs for beginners — no pace pressure, just good vibes and good company.
-
-We wrote a full guide covering the best ones across the city. Link in bio 🔗
-
-Running club recommendations? Drop them below 👇
-
-#londonrunning #londonrunners #runninglondon #londonrunningclub #couchto5k #londonparkrun #londonsportscommunity #londonsports #runningcommunity #londonlife #londonactivities #londonfitness #beginnerrunner #startrunning #socialsports #londoncommunity #sportscommunity #runningclubs #getactive #playsport #thingstodoinlondon #runlondon #londonmarathon #fitnesslondon #activelondon
-```
-
----
-
-#### Day 13 — Saturday
-- **Platform:** Instagram
-- **Type:** Static post
-- **Pillar:** Community/Engagement
-- **Topic:** "What sport are you playing this weekend?"
-- **Post time:** 9:00 AM GMT
-
-**Caption:**
-```
-Saturday morning check-in ☀️
-
-What are you playing this weekend?
-
-⚽ Football
-🏃 Running
-🎾 Tennis / Padel
-🏀 Basketball
-🏊 Swimming
-🏸 Badminton
-🛋️ Sofa (no judgement)
-
-Drop your answer below 👇
-
-If you said sofa... maybe it's time to browse our directory 😏 Link in bio.
-
-#weekendsport #saturdaysport #londonsportscommunity #londonsports #londonweekend #londonlife #londonactivities #londonfitness #whatareyouplaying #socialsports #londoncommunity #sportscommunity #getactive #playsport #saturdayvibes #londonboroughs #sportslondon #fitnesslondon #activelondon #londongroups #findyoursport #thingstodoinlondon #londonmates #weekendvibes #londonoutdoors
-```
-
----
-
-#### Day 14 — Sunday
-- **Platform:** Both
-- **Type:** Reel + TikTok
-- **Pillar:** Group Spotlight
-- **Topic:** Feature a running club or padel group
-- **Post time:** 10:00 AM GMT
-
-**Caption (IG):**
-```
-Group Spotlight 🔦
-
-[GROUP NAME] — [Borough]
-
-🏃 [Brief description: e.g. "Beginner-friendly running club, every Saturday 9AM. Free to join. Great post-run coffee spot nearby."]
-
-One of 150+ groups on our free directory.
-
-Run a group? Get listed for free — DM us or submit on the site 💬
-
-🔗 Link in bio
-
-#londonrunning #londonsportscommunity #londonsports #runningclub #londonlife #londonrunners #londonfitness #socialsports #londoncommunity #sundayrun #sportscommunity #londonactivities #getactive #playsport #londonboroughs #sportslondon #fitnesslondon #londongroups #runningcommunity #activelondon #findyoursport #thingstodoinlondon #londonmates #runlondon #joinateam
-```
-
----
-
-## 3. Hashtag Strategy
-
-### Set A — General London Sports
-```
-#londonsportscommunity #londonsports #londonfitness #londonlife #thingstodoinlondon #londoncommunity #socialsports #sportslondon #londonactivities #getactive #playsport #fitnesslondon #activelondon #sportscommunity #londonboroughs #londongroups #findyoursport #joinateam #londonmates #meetpeopleinlondon #newtoLondon #londonoutdoors #weekendsport #londonevents #sportsinlondon
-```
-
-### Set B — Sport-Specific (rotate by topic)
-```
-#londonfootball #londonrunning #londonpadel #londontennis #londonbasketball #londonswimming #londonbadminton #londoncricket #londonrugby #5aside #padellondon #padeluk #runninglondon #londonrunningclub #footballlondon #londonparkrun #racketsports #casualfootball #sundayleague #londonrunners #runlondon #padeltennis #londonmarathon #tennislondon #londonsportclubs
-```
-
-### Set C — Community & Discovery
-```
-#londonlife #london #thingstodoinlondon #londonbylondoners #hiddenlondon #explorelondon #londonlocal #eastlondon #southlondon #westlondon #northlondon #movedtolondon #londonliving #londonweekend #saturdaysport #makingfriendsinlondon #londonfriends #adultfriendship #londonvibes #visitlondon #ilovelondon #timeoutlondon #secretlondon #londontips #londonguide
-```
-
-### TikTok-Specific Hashtags
-Use these in addition to 3-5 from the sets above:
-```
-#fyp #foryou #foryoupage #londontiktok #londontok #sportstok #fittok #londoncheck #uktiktok #tiktoklondon #viral
-```
-
-**Rotation rule:** Use Set A as your base (always include 8-10 from Set A). Rotate in 10-12 from Set B or C depending on the post topic. Never use the exact same 25 hashtags twice in a row.
-
----
-
-## 4. Launch Posts — Detailed
-
-### Post 1 (Day 1): Launch Announcement
-
-**Format:** Reel (30-45 sec) + TikTok
-
-**Visual concept:** Screen recording scrolling through the website, text overlays explaining what it is, upbeat background music.
-
-**Full caption:** *(See Day 1 above)*
-
-**CTA:** "Link in bio to browse" + "What sport are you looking for? Comment below"
-
----
-
-### Post 2 (Day 2): Find Your Sport Carousel
-
-**Format:** 10-slide carousel
-
-**Design:**
-- Slide 1: Bold title "Find Your Sport in London" — emerald background, white text
-- Slides 2-9: One sport per slide — sport emoji + name + "X groups listed" — clean, minimal design
-- Slide 10: CTA — "Browse them all → londonsportscommunity.co.uk"
-
-**Full caption:** *(See Day 2 above)*
-
-**CTA:** "Save this 🔖 and send it to someone who needs it"
-
----
-
-### Post 3 (Day 3): First Borough Spotlight
-
-**Format:** Reel (20-30 sec) + TikTok
-
-**Visual concept:** Map zooming into the borough, quick cuts of local parks/sports facilities (stock or original), text overlays listing available sports and group count.
-
-**Full caption:** *(See Day 3 above)*
-
-**CTA:** "Which borough should we spotlight next? Comment below"
-
----
-
-## 5. Reel/TikTok Script Templates
-
-### Template 1: "Best [Sport] Spots in London"
-
-```
-HOOK (0-3s):
-[Text on screen]: "Best [sport] spots in London"
-[You/voiceover]: "If you play [sport] in London, you need to know about these"
-
-BODY (3-20s):
-[Quick cuts of locations or graphics]
-"Number one — [Location/Group] in [Borough]. [One line about it.]"
-"Number two — [Location/Group] in [Borough]. [One line.]"
-"Number three — [Location/Group] in [Borough]. [One line.]"
-
-CTA (20-25s):
-"We've listed all of them on our free directory."
-[Text on screen]: "Link in bio — londonsportscommunity.co.uk"
-"Go find your spot."
-```
-
-### Template 2: "POV: You Just Moved to London"
-
-```
-HOOK (0-3s):
-[Text on screen]: "POV: you just moved to London and want to play sport"
-[Sitting on sofa looking bored, scrolling phone]
-
-BODY (3-20s):
-[Voiceover or text overlays, quick transitions]
-"You Google 'football groups London' — 10 million results, none helpful"
-"You try Facebook groups — last post was 2019"
-"You ask Reddit — they tell you to move to Manchester"
-[Beat drop / transition]
-"Then you find London Sports Community"
-[Screen recording: browsing the site, picking a sport, finding groups]
-
-CTA (20-25s):
-[Text on screen]: "150+ real groups. 33 boroughs. Completely free."
-"Link in bio. Go play something."
-```
-
-### Template 3: "Did You Know?" Stat Hook
-
-```
-HOOK (0-3s):
-[Text on screen]: "Did you know there are [X] [sport] courts/clubs in London?"
-[Surprised face or head shake]
-
-BODY (3-18s):
-"London has [X] [sport] [courts/clubs/groups] and most people don't even know they exist."
-[Show 2-3 examples with quick cuts or graphics]
-"[Location 1] in [Borough]"
-"[Location 2] in [Borough]"  
-"[Location 3] in [Borough]"
-
-CTA (18-25s):
-"We've listed them all for free on London Sports Community"
-[Point to link / text on screen]
-"Stop scrolling. Go play."
-```
-
-**Production tips:**
-- Use trending audio where it fits (check what's current at time of posting)
-- Captions on screen always — most people watch on mute
-- Keep it under 30 seconds for TikTok, can go to 45 for IG Reels
-- Film vertical (9:16)
-- Good natural lighting > fancy setup
-
----
-
-## 6. Engagement Strategy
-
-### Week 1 Follow Strategy
-
-**Follow 50-100 accounts across these categories:**
-
-| Category | Examples to find | How many |
-|----------|-----------------|----------|
-| London sports clubs/groups | Search sport + London | 20-25 |
-| London fitness pages | Gyms, PT accounts, fitness influencers | 10-15 |
-| Borough community pages | @hackneygazette, local pages | 10-15 |
-| London lifestyle/events | @timeoutlondon style accounts | 5-10 |
-| Sports brands with London presence | Local branches, ambassadors | 5-10 |
-
-**Don't follow/unfollow spam.** Follow accounts you'd genuinely want to engage with. Quality > quantity.
-
-### Comment Strategy
-
-**Daily target:** 10-15 genuine comments on relevant London sports content.
-
-**Comment formula:**
-- Be specific to their content (not generic "great post! 🔥")
-- Add value or ask a question
-- Don't plug your account in comments (ever)
-
-**Good examples:**
-- "That pitch at [park] is class, we've got a few groups listed there too"
-- "Padel is taking over London honestly, where's this court?"
-- "This looks like such a good session, whereabouts in London?"
-
-**Bad examples:**
-- "Check out our page! 🔥🔥🔥"
-- "Nice! 💪"
-- "Follow us for more London sports content"
-
-### Story Engagement (Daily)
-
-Run **2-3 interactive Stories per week:**
-
-| Type | Example |
-|------|---------|
-| **Poll** | "Football or running?" / "Morning or evening sessions?" |
-| **Question box** | "What sport do you wish you could try?" |
-| **Quiz** | "How many boroughs in London?" / "Which borough has the most parks?" |
-| **This or That** | "5-a-side or 11-a-side?" / "Gym or team sport?" |
-| **Countdown** | For blog drops or new borough spotlights |
-
-### Repost/Share Strategy
-
-**When group owners or users tag you:**
-1. Repost to Stories immediately (within a few hours)
-2. Add a "🔥 Love seeing this!" or relevant comment sticker
-3. DM them a thank you: "Thanks for the shoutout! Let us know if your listing needs updating 💬"
-4. If it's great content, ask permission to repost to feed
-
-**Proactive outreach to listed groups:**
-- DM groups after listing them: "Hey! We've just listed [Group Name] on London Sports Community — a free directory helping people find groups like yours. Here's your listing: [link]. Feel free to share it! 🙌"
-- Don't ask for anything in return. Just give value.
-- If they share it, you get free reach.
-
-### DM Response Templates
-
-**When someone asks about groups:**
-```
-Hey! What sport and area are you looking for? I can point you to some groups 🏃‍♂️
-```
-
-**When a group wants to be listed:**
-```
-That's great! You can submit your group here: [link to submit page] — it's completely free. We'll get you listed asap 🙌
-```
-
-**When someone says thanks:**
-```
-Love to hear it! Let us know how your first session goes 💪
-```
-
----
-
-## Quick Reference: Posting Schedule
-
-| Day | Platform | Type | Pillar |
-|-----|----------|------|--------|
-| Mon | Both | Reel/TikTok | Launch / Group Spotlight |
-| Tue | IG | Carousel | Sport Guide / Tips |
-| Wed | Both | Reel/TikTok | Borough Spotlight |
-| Thu | IG | Stories | Engagement / BTS |
-| Fri | Both | Reel/TikTok | Tips / Sport Guide |
-| Sat | IG | Static | Community/Engagement |
-| Sun | Both | Reel/TikTok | Sport Guide / Group Spotlight |
-
-**Best posting times (UK audience):**
-- Weekdays: 12:00-1:00 PM or 5:30-6:30 PM
-- Weekends: 9:00-11:00 AM
-
----
-
-## Metrics to Track (Weekly)
-
-| Metric | Target (Month 1) |
-|--------|-------------------|
-| Followers | 500-1,000 |
-| Avg. Reel views | 500-2,000 |
-| Website clicks (from bio) | 50-100/week |
-| Engagement rate | 5%+ |
-| Story views | 30%+ of followers |
-| DMs received | 10+/week |
-
-**Tools:** Instagram Insights (built-in), TikTok Analytics, Google Analytics for website referral tracking.
-
----
-
-*Launch pack prepared for London Sports Community. Adjust group names, borough selections, and stats based on actual directory data at time of posting.*
+## 7. Launch gate and owner decisions
+- Confirm account handles and public profile links, roles and 2FA; no password in repo. Verify correct account type, TikTok web-link eligibility ([official account guidance](https://support.tiktok.com/en/using-tiktok/growing-your-audience/switching-to-a-creator-or-business-account)), and music rights.
+- Check all scripts/landing URLs on the current site; choose 3 posts to produce first; record native baselines. Use platform analytics and current professional dashboard [Best Practices](https://about.fb.com/news/2024/10/best-practices-education-hub-creators-instagram/), not claims about a single algorithm signal.
+- Verify newsletter sign-up and actual unsubscribe/delivery workflow before promising weekly email; it currently collects email through footer, but collection is not confirmation of an active newsletter send system.
+- Approve attribution/privacy changes separately; only then add measurement or verified social links to the site. Do not install ad pixels or launch paid campaigns until there is a measurable organic journey.
+- No contact, content publication, account creation or spending is authorised by this document itself.
