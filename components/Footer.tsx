@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Brand from './Brand';
 import NewsletterForm from './NewsletterForm';
 import AnalyticsPreferences from './AnalyticsPreferences';
 
@@ -9,12 +10,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10">
           {/* Brand */}
           <div className="md:col-span-4">
-            <Link href="/" className="flex items-center gap-2.5 mb-4">
-              <div className="w-9 h-9 rounded-lg bg-emerald-600 flex items-center justify-center">
-                <span className="text-white font-bold text-sm">LS</span>
-              </div>
-              <span className="font-semibold text-white text-[15px]">London Sports</span>
-            </Link>
+            <Brand dark className="mb-4" />
             <p className="text-stone-400 text-sm leading-relaxed max-w-xs mb-6">
               We&apos;re building London&apos;s community sports directory. Helping you find local groups, clubs, and pickup games across the city.
             </p>

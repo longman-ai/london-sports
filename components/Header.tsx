@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import Brand from './Brand';
 import { useState } from 'react';
 
 interface HeaderProps {
@@ -21,14 +22,7 @@ export default function Header({ transparent = false }: HeaderProps) {
       <div className="w-full max-w-6xl px-5 sm:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-2.5 group">
-            <div className="w-9 h-9 shrink-0 rounded-lg bg-emerald-600 flex items-center justify-center group-hover:bg-emerald-700 transition-colors">
-              <span className="text-white font-bold text-sm tracking-tight">LS</span>
-            </div>
-            <span className="font-semibold text-stone-900 text-[14px] sm:text-[15px]">
-              London Sports Community
-            </span>
-          </Link>
+          <Brand />
 
           {/* Desktop Nav */}
           <nav className="hidden md:flex items-center gap-1">
